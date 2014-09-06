@@ -10,6 +10,6 @@ To learn more about R2M, see the following topics:
 * Installing R2M
 ** Prerequisites
 ** Obtaining the R2M plugin
-* Entering a REST URL example in the plugin
-* Writing your App using the R2M code
+* Entering a REST URL in the Plugin
+* Calling Your Generated Code
 * Feedback
