@@ -21,12 +21,12 @@ The R2M plugin package for Android is available in the IntelliJ JetBrains plugin
 
 **To install the R2M plugin from your local workstation:**
 
-1.Run Android Studio.
-1. From the menu bar, select **Android Studio > Preferences**.
-2. In the lefthand list, scroll down to the **IDE Settings** section and select **Plugins**.
-3. In the lower righthand corner of the **Plugins** pane, click **Install plugin from disk**.
-4. Browse to the the downloaded plugin package, and double-click it to select it.
-5. Restart Android Studio.
+1. Run Android Studio.
+2. From the menu bar, select **Android Studio > Preferences**.
+3. In the lefthand list, scroll down to the **IDE Settings** section and select **Plugins**.
+4. In the lower righthand corner of the **Plugins** pane, click **Install plugin from disk**.
+5. Browse to the the downloaded plugin package, and double-click it to select it.
+6. Restart Android Studio.
 
 ## Verifying the Installation
 If the installation is successful, a new Magnet menu item appears in the Android Studio menu bar. To start the plugin, select Magnet > Rest Controller.
