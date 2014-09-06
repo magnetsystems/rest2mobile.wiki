@@ -10,6 +10,7 @@ To learn more about R2M, see the following topics:
 * [[Installing R2M | InstallingR2M]]
   * Prerequisites
   * Obtaining the R2M plugin
+  * Verifying the Installation
 * Entering a REST URL in the Plugin
 * Calling Your Generated Code
 * Feedback
