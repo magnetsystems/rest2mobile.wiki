@@ -4,10 +4,14 @@
 * Latest version of Android Studio or IntelliJ
 * Network access. The generated code uses the Magnet SDK, which is only available for R2M from the Maven repository.
 * Android minSDKVersion value of 16 or later.
+
 ## Obtaining the r2m Plugin
 The R2M plugin package for Android is available in the IntelliJ JetBrains plugin repository, or you can download from this Github site it to your workstation.
+
 ## Installing the Plugin
+
 **To install the R2M plugin from the JetBrains repository:**
+
 1. Run Android Studio.
 2. From the menu bar, select **Android Studio > Preferences.**
 3. In the lefthand list, scroll down to the **IDE Settings** section and select **Plugins**.
