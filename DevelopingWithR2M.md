@@ -8,4 +8,4 @@ This topic is the entry point for a "class" that covers the following tasks:
 * Sending a REST request
 * Accessing the JSON data.
 
-To follow the class start to finish, click on Running the plugin. You can also skip through the lessons, depending on your interests.
+To follow the class start to finish, click Running the Plugin. You can also skip through the lessons, depending on your interests, using the links in the sidebar.
