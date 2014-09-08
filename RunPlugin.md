@@ -107,3 +107,47 @@ The following table explains each field and control:
 </tr>
 </tbody>
 </table>
+<h2>Generate and Inspect Code</h2>
+Once you enter the example REST parameters for the web service, click <bold>Test API</bold> to test the request and results. Once you have a successful request, you can generate code. If you want to
+change some aspect of the request later on, all you have to do is enter new REST parameters and JSON responses and re-generate the code.
+
+After you click <bold>Generate Service</bold>, you should see the generated code in the <code>app/</code> directory of your project, in the following subdirectories: 
+<dl>
+    <dt>
+        <code>src/main/java/<i>package_name</i>/controller/api/</code>
+    </dt>
+    <dd>
+        Contains <bold>controller</bold> code. A controller sends REST requests to the web service. 
+        <p><i>package_name</i> is the package name you specified in the plugin.</p>
+        The controller has one interface and one class:
+        <dl>
+            <dt>
+                Interface <code><i>classname</i>.java</code>
+            </dt>
+            <dd>
+                An interface that specifies the call parameters and object type for the REST request. <i>classname</i> is the class name you specified in the plugin. The
+                interface contains the method or methods you specified in the plugin.
+            </dd>
+            <dt>
+                Class <code><i>classname</i>Factory.java</code>
+            </dt>
+            <dd>
+                Generates an instance of <code><i>classname</i>.java</code>.
+            </dd>
+        </dl>
+        To learn more about making REST requests with the generated code, see [Send a REST request|SendRESTRequest]]
+    </dd>
+    <dt>
+        <code>src/main/java/<i>package_name</i>/model/beans/</code>
+    </dt>
+    <dd>
+        Contains Java bean classes for structured JSON data.
+    </dd>
+    To learn more about accessing JSON data with the Java beans, see [[Access JSON Data|AccessJSON]]
+</dl>
+<table>
+    <tr>
+        <td style="width:50%;">Previous:[[Developing an App With r2m|DevelopingWithR2M]]</td>
+        <td style="width:50%;">[[Update the Build File|UpdateBuildFile]]:Next</td>
+    </tr>
+</table>
