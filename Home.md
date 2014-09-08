@@ -12,7 +12,8 @@ To learn more about R2M, see the following topics:
   * Obtaining the R2M plugin
   * Verifying the Installation
 * Developing an App with r2m
-  * 
-  * Calling Your Generated Code
-  * 
+  * Running the Plugin
+  * Updating the Build File
+  * Sending a REST Request
+  * Accessing the JSON data
 * Feedback
