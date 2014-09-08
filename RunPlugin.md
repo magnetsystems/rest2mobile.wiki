@@ -1,4 +1,4 @@
-<h1>Generate r2m Code</h1>
+<h1>Generating r2m Code</h1>
 The r2m plugin generates code from a REST example. The input is either a full, working REST URL, or the base URL, paths, query parameters, and HTTP headers for an actual REST URL. If you want, you can specify the expected JSON response, but you can also test the REST request in the plugin and then use the returned JSON as the expected response.
 
 Even though you use an actual example for the request and the JSON, the generated code is parameterized. THe method signature for sending the REST request allows you to specify paths, query parameters, and HTTP headers at runtime. The code automatically unmarshals the JSON into Java objects for structured data and Java primitives for simple data.
@@ -107,7 +107,7 @@ The following table explains each field and control:
 </tr>
 </tbody>
 </table>
-<h2>Generate and Inspect Code</h2>
+<h2>Generate and View Code</h2>
 Once you enter the example REST parameters for the web service, click <bold>Test API</bold> to test the request and results. Once you have a successful request, you can generate code. If you want to
 change some aspect of the request later on, all you have to do is enter new REST parameters and JSON responses and re-generate the code.
 
