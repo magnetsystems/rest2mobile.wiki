@@ -9,7 +9,7 @@ To generate the code, start by running the plugin and entering the REST request.
 To run the plug, from the main menu select **Magnet > Rest Controller**.
 
 This screenshot shows an example of the plugin running in the Mac OS X version of Android Studio:
-![r2m plugin example](https://github.com/magnetsystems/r2m/images/r2m_plugin_screen.png)
+![r2m plugin example](https://github.com/magnetsystems/r2m/wiki/images/r2m_plugin_screen.png)
 
 The following table explains each field and control:
 
