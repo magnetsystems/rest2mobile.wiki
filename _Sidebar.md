@@ -1,3 +1,3 @@
 # Installing r2m
-# Developing 
+# Developing an App with r2m
 # Running the Plugin
