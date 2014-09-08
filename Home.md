@@ -7,7 +7,7 @@ r2m turns actual REST URLs and JSON responses into Objective-C, Java, or JavaScr
 
 To learn more about R2M, see the following topics:
 * [[Generating REST code by example (a 30-second view)|RESTByExampleCode]]
-* [[Installing R2M | InstallingR2M]]
+* [[Installing r2m | InstallingR2M]]
   * Prerequisites
   * Obtaining the R2M plugin
   * Verifying the Installation
