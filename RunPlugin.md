@@ -16,7 +16,10 @@ The following table explains each field and control:
 <table>
 <thead>
 <tr>
-    <td>Item</td><td>Name</td><td>Use</td><td>Notes</td>
+    <td style="width: 10%; text-align:center;">Item</td>
+    <td style="width: 20%;">Name</td>
+    <td style="width: 35%;">Use</td>
+    <td style="width: 35%">Notes</td>
 </tr>
 </thead>
 <tbody>
