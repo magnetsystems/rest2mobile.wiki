@@ -13,8 +13,8 @@ This screenshot shows an example of the plugin running in the Mac OS X version o
 
 The following table explains each field and control:
 
-Item | Name | Use | Notes
---------------------------
+Item  |  Name  |  Use  |  Notes
+-------------------------------
 1 | Class | Specifies a class prefix for the generated code. | Can encapsulate several REST URLs.
 2 | Add Method control | Allows you to add a new method to the API Service class |
 3 | Method name | The name for the newly-added method | A good naming scheme is to include the type of request and other unique identification
