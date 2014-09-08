@@ -6,6 +6,6 @@ This topic is the entry point for a "class" that covers the following tasks:
 * Running the Plugin.
 * Updating the Build File
 * Sending a REST request.
-* Retrieving the JSON response data.
+* Accessing the JSON data.
 
 To follow the class start to finish, click on Running the plugin. You can also skip through the lessons, depending on your interests.
