@@ -3,9 +3,9 @@ To develop an Android app using r2m, you run the r2m plugin to generate Android 
 
 This topic is the entry point for a "class" that covers the following tasks:
 
-* Running the Plugin.
+* Running the Plugin
 * Updating the Build File
-* Sending a REST request.
+* Sending a REST request
 * Accessing the JSON data.
 
 To follow the class start to finish, click on Running the plugin. You can also skip through the lessons, depending on your interests.
