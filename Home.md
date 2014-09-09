@@ -1,9 +1,9 @@
-# Magnet REST to Mobile (r2m)
+# Magnet rest2mobile
 
-Welcome to the Magnet REST to Mobile (r2m) wiki.
+Welcome to the Magnet rest2mobile wiki.
 
-*But what is r2m?*
-r2m turns actual REST URLs and JSON responses into Objective-C, Java, or JavaScript components that you can call from your mobile app. The components are native classes and interfaces that automatically handle server connections and type safety. In your own code, you call methods to set REST parameters and send the REST request. Your app receives a response object that bundles the JSON in objects or primitives.
+*But what is rest2mobile?*
+rest2mobile turns actual REST URLs and JSON responses into Objective-C, Java, or JavaScript components that you can call from your mobile app. The components are native classes and interfaces that automatically handle server connections and type safety. In your own code, you call methods to set REST parameters and send the REST request. Your app receives a response object that bundles the JSON in objects or primitives.
 
 To learn more about R2M, see the following topics:
 * [[Generating REST code by example (a 30-second view)|RESTByExampleCode]]
