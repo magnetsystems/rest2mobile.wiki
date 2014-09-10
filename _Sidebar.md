@@ -1,7 +1,7 @@
 * [[Home]]
-* [[Generating REST code by example (a 30-second view)|RESTByExampleCode]]
+* [[Generating REST code]]
 * Using the plugin for Xcode
-  * [[Getting started|r2m-plugin-ios#wiki-Getting-started]]
+  * [[Getting started]]
 
 
 
