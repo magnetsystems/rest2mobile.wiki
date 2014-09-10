@@ -1,14 +1,13 @@
-# Installing rest2mobile
 ## Prerequisites
 * Java JDK 1.6 or later
 * Latest version of Android Studio or IntelliJ IDEA
 * Network access. The generated code uses the Magnet SDK, which is only available for R2M from the Maven repository.
 * Android minSDKVersion value of 16 or later.
 
-## Obtaining the rest2mobile Plugin
+## Getting the rest2mobile Plugin
 The R2M plugin package for Android is available in the IntelliJ JetBrains plugin repository, or you can download from this Github site it to your workstation.
 
-## Installing the Plugin
+## Installing the plugin
 
 **To install the rest2mobile plugin from the JetBrains repository:**
 
