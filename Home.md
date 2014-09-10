@@ -1,5 +1,8 @@
 # Magnet rest2mobile
 
+<img src="http://developer.magnet.com/tmp/img/logo_r2m_main.png"
+ alt="rest2mobile logo" title="rest2mobile" align="right" />
+
 Welcome to the Magnet rest2mobile wiki.
 
 *What is rest2mobile?*
@@ -30,3 +33,10 @@ To learn more about R2M, see the following topics:
   * Sending a REST Request
   * Accessing the JSON data
 * Feedback
+
+[website]: http://developer.magnet.com
+[techdoc]: https://github.com/magnetsystems/r2m/wiki
+[r2m-plugin-android]:https://github.com/magnetsystems/r2m-plugin-android/
+[r2m-plugin-ios]:https://github.com/magnetsystems/r2m-plugin-ios/
+[r2m-cli]:https://github.com/magnetsystems/r2m-cli/
+[license]: http://www.apache.org/licenses/LICENSE-2.0
