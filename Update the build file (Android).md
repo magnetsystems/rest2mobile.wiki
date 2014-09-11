@@ -19,7 +19,7 @@ The generated rest2mobile code depends on three libraries that aren't specified 
     </dt>
 </dl>
 
-### Adding repositories and dependencies
+### Add repositories and dependencies
 To specify these dependencies, add the following code to the beginning of the <code>build.gradle</code> file in your project's <code>app/</code>:
 <pre>
 repositories {
@@ -40,8 +40,7 @@ dependencies {
 }
 </pre>
 <p>
-<strong>Note:</strong> In the <code>dependencies</code> section, the first <code>compile</code> element <code>compile fileTree(dir: 'libs', include: ['*.jar'])</code> may already be in your
-<code>build.gradle</code> file. Remove the existing entry.
+<strong>Note:</strong> In the <code>dependencies</code> section, the first <code>compile</code> element <code>compile fileTree(dir: 'libs', include: ['*.jar'])</code> may already be in your <code>build.gradle</code> file. Remove the existing entry.
 
 ### Rebuild the project
 
