@@ -2,9 +2,11 @@
 * [[rest2mobile in 1 minute]]
 * iOS development
   * [[Getting started|Getting started (iOS)]]
+  * [[Generating rest2mobile code]]
 * Android development
   * [[Getting started|Getting started (Android)]]
-  * [[Generating rest2mobile code|Generating rest2mobile code (Android)]]
+  * [[Generating rest2mobile code]]
+  * [[Updating the build file|Updating the build file (Android)]]
 
 <!---
 * [[Developing an App with r2m|DevelopingWithR2M]]
