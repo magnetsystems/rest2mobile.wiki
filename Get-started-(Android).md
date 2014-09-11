@@ -1,4 +1,4 @@
-Make sure you have the following installed on your development system:
+## System requirements
 
 * Java JDK 1.6 or later
 * Android Studio or IntelliJ IDEA (latest versions)
