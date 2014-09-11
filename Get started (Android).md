@@ -1,16 +1,22 @@
-## Prerequisites
+Make sure you have the following installed on your development system:
+
 * Java JDK 1.6 or later
-* Latest version of Android Studio or IntelliJ IDEA
-* Network access. The generated code uses the Magnet SDK, which is only available for R2M from the Maven repository.
-* Android minSDKVersion value of 16 or later.
+* Android Studio or IntelliJ IDEA (latest versions)
+* Android minSDKVersion value of 16 or later
+
+To set up your development system to use the plugin:
+
+1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-android/releases
+2. Install the rest2mobile CLI (r2m) as described [here](https://github.com/magnetsystems/r2m-cli/wiki/Install-r2m).
+3. Update your build file so Gradle grabs the rest2mobile SDK as described [here](https://github.com/magnetsystems/r2m/wiki/Update-the-build-file-%28Android%29).
 
 <!---
-## Getting the rest2mobile plugin
-The R2M plugin package for Android is available in the IntelliJ JetBrains plugin repository, or you can download from this Github site it to your workstation.
+## Get the rest2mobile plugin
+The rest2mobile plugin is available in the IntelliJ JetBrains plugin repository, or you can download from this Github site it to your workstation.
 
-## Installing the plugin
+## Install the plugin (IntelliJ)
 
-**To install the rest2mobile plugin from the JetBrains repository:**
+To install the rest2mobile plugin from the JetBrains repository
 
 1. Run Android Studio or IntelliJ IDEA.
 2. From the menu bar, select **Android Studio > Preferences** or **IntelliJ IDEA > Preferences**.
@@ -19,7 +25,9 @@ The R2M plugin package for Android is available in the IntelliJ JetBrains plugin
 5. At the top left of the **Browse JetBrains Plugins** dialog, use the search box to search for Magnet. 
 6. You should see **Magnet r2m Plugin** in the list. Install this plugin, then restart Android Studio.
 
-**To install the rest2mobile plugin from your local workstation:**
+## Install the plugin (Android Studio)
+
+To install the rest2mobile plugin from your local workstation
 
 1. Run Android Studio.
 2. From the menu bar, select **Android Studio > Preferences**.
