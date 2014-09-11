@@ -13,7 +13,7 @@
 To set up your development system to use rest2mobile:
 
 1. Install the rest2mobile CLI (r2m) as described [here](https://github.com/magnetsystems/r2m-cli/wiki/Install-r2m).
-3. Import the SDK:
+2. Import the SDK:
    * For PhoneGap or a web app, instructions are [here](https://github.com/magnetsystems/rest2mobile/wiki/Import-the-SDK-(PhoneGap-web-app)).
    * For Node.js apps, instructions are [here](https://github.com/magnetsystems/rest2mobile/wiki/Import-the-SDK-into-your-Node.js-app).
 
