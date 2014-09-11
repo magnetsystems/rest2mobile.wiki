@@ -1,6 +1,6 @@
-The r2m plugin generates code from a REST example. The input is either a full, working REST URL, or the base URL, paths, query parameters, and HTTP headers for an actual REST URL. If you want, you can specify the expected JSON response, but you can also test the REST request in the plugin and then use the returned JSON as the expected response.
+The rest2mobile plugin generates code from a REST example. The input is either a full, working REST URL, or the base URL, paths, query parameters, and HTTP headers for an actual REST URL. If you want, you can specify the expected JSON response, but you can also test the REST request in the plugin and then use the returned JSON as the expected response.
 
-Even though you use an actual example for the request and the JSON, the generated code is parameterized. THe method signature for sending the REST request allows you to specify paths, query parameters, and HTTP headers at runtime. The code automatically unmarshals the JSON into Java objects for structured data and Java primitives for simple data.
+Even though you use an actual example for the request and the JSON, the generated code is parameterized. The method signature for sending the REST request allows you to specify paths, query parameters, and HTTP headers at runtime. The code automatically unmarshalls the JSON into Java objects for structured data and Java primitives for simple data.
 
 ##Enter REST request parameters
 To generate the code, start by running the plugin and entering the REST request.
@@ -106,9 +106,10 @@ The following table explains each field and control:
 </tr>
 </tbody>
 </table>
-<h2>Generate and View Code</h2>
-Once you enter the example REST parameters for the web service, click <bold>Test API</bold> to test the request and results. Once you have a successful request, you can generate code. If you want to
-change some aspect of the request later on, all you have to do is enter new REST parameters and JSON responses and re-generate the code.
+
+### Generating and viewing code
+
+Once you enter the example REST parameters for the web service, click <bold>Test API</bold> to test the request and results. Once you have a successful request, you can generate code. If you want to change some aspect of the request later on, all you have to do is enter new REST parameters and JSON responses and re-generate the code.
 
 After you click <bold>Generate Service</bold>, you should see the generated code in the <code>app/</code> directory of your project, in the following subdirectories: 
 <dl>
@@ -134,7 +135,9 @@ After you click <bold>Generate Service</bold>, you should see the generated code
                 Generates an instance of <code><i>classname</i>.java</code>.
             </dd>
         </dl>
+<!---
         To learn more about making REST requests with the generated code, see [Send a REST request|SendRESTRequest]]
+--->
     </dd>
     <dt>
         <code>src/main/java/<i>package_name</i>/model/beans/</code>
@@ -142,11 +145,16 @@ After you click <bold>Generate Service</bold>, you should see the generated code
     <dd>
         Contains Java bean classes for structured JSON data.
     </dd>
+<!---
     To learn more about accessing JSON data with the Java beans, see [[Access JSON Data|AccessJSON]]
+--->
 </dl>
 <table>
+
+<!---
     <tr>
         <td style="width:50%;">Previous:[[Developing an App With r2m|DevelopingWithR2M]]</td>
         <td style="width:50%;">[[Update the Build File|UpdateBuildFile]]:Next</td>
     </tr>
+--->
 </table>
