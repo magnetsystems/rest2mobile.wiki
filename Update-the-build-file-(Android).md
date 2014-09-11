@@ -15,7 +15,7 @@ The generated rest2mobile code depends on three libraries that aren't specified 
         The Magnet SDK library, available as an Android archive in the central Maven repository.
     </dd>
     <dt>
-        The r2m library, available from Github
+        The rest2mobile library, available from Github
     </dt>
 </dl>
 
