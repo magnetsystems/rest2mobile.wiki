@@ -12,10 +12,10 @@ The generated rest2mobile code depends on three libraries that aren't specified 
         <code>com.magnet:magnet-sdk-android:2.3.1-SNAPSHOT@aar</code>
     </dt>
     <dd>
-        The Magnet SDK library, available as an Android archive in the central Maven repository.
+        The rest2mobile SDK library, available as an Android archive in the central Maven repository.
     </dd>
     <dt>
-        The rest2mobile library, available from Github
+        The rest2mobile library, available from Github.
     </dt>
 </dl>
 
