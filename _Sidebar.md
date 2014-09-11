@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Generating REST code]]
+* [[Generating REST code (a 30-second view)]]
 * iOS development
   * [[Getting started|Getting started (iOS)]]
 
