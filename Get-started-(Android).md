@@ -26,11 +26,10 @@ The rest2mobile plugin is available in the IntelliJ JetBrains plugin repository,
 To install the rest2mobile plugin from the JetBrains repository
 
 1. Run Android Studio or IntelliJ IDEA.
-2. From the menu bar, select **Android Studio > Preferences** or **IntelliJ IDEA > Preferences**.
-3. In the lefthand list, scroll down to the **IDE Settings** section and select **Plugins**.
-4. In the lower lefthand corner of the **Plugins** pane, click **Install JetBrains plugin**.
-5. At the top left of the **Browse JetBrains Plugins** dialog, use the search box to search for Magnet. 
-6. You should see **Magnet r2m Plugin** in the list. Install this plugin, then restart Android Studio.
+2. Select **Android Studio > Preferences** or **IntelliJ IDEA > Preferences**.
+3. Under **IDE Settings** section, click **Plugins**.
+4. Search for Magnet, select the Magnet rest2mobile plugin, and click **Install JetBrains plugin**.
+5. Restart Android Studio.
 
 
 --->
