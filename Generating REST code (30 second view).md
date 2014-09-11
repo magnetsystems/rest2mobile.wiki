@@ -12,6 +12,4 @@ For example, to generate the code for sending REST requests to Google Maps and g
 
 When you put this into the plugin, you can generate the native code that sends the request and puts the result into primitives and objects from which you can get individual pieces of data.
 
-The [r2m-examples](r2m-examples) GitHub repository contains several REST URL examples that access widely-used web services. Try them out in the rest2mobile plugin to see the results. See [Calling Your Generated Code] to learn how to integrate the plugin results with a mobile app.
-
-[r2m-examples]:https://github.com/magnetsystems/r2m-examples
+The [r2m-examples](https://github.com/magnetsystems/r2m-examples) GitHub repository contains several REST URL examples that access widely-used web services. Try them out in the rest2mobile plugin to see the results. See [Calling Your Generated Code] to learn how to integrate the plugin results with a mobile app.
