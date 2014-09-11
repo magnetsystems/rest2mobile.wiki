@@ -9,7 +9,8 @@
 
 To set up your development environment to use the plugin:
 
-1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-ios/releases to your ~/Library/Application Support/Developer/Shared/Xcode/Plug-ins folder.
+1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-ios/releases to this folder:  
+    ~/Library/Application Support/Developer/Shared/Xcode/Plug-ins.
 2. Restart Xcode.
 3. Install the rest2mobile CLI (r2m) as described [here](https://github.com/magnetsystems/r2m-cli/wiki/Install-r2m).
 4. Update your podfile build file as described [here](https://github.com/magnetsystems/r2m/wiki/Update-the-Podfile).
