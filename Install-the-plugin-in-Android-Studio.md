@@ -1,7 +1,0 @@
-To install the rest2mobile plugin for Android Studio:
-
-1. Run Android Studio.
-2. From the menu bar, select **Android Studio > Preferences**.
-3. Under **IDE Settings**, click **Plugins** and then click **Install plugin from disk**.
-5. Navigate to the folder where you downloaded the plugin and double-click it.
-6. Restart Android Studio.
