@@ -6,7 +6,6 @@
 * Android development
   * [[Get started|Get started (Android)]]
   * [[Generate rest2mobile code]]
-  * [[Update the build file|Update the build file (Android)]]
 
 <!---
 * [[Develop an app with rest2mobile]]
