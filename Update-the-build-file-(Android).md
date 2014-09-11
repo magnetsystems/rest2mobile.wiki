@@ -41,6 +41,8 @@ dependencies {
 </pre>
 <p>
 <strong>Note:</strong> In the <code>dependencies</code> section, the first <code>compile</code> element <code>compile fileTree(dir: 'libs', include: ['*.jar'])</code> may already be in your
-<code>build.gradle</code> file. You should remove the existing entry.
-<h2>Rebuild the Project</h2>
+<code>build.gradle</code> file. Remove the existing entry.
+
+### Rebuild the project
+
 Once you update <code>build.gradle</code>, rebuild your project by selecting <bold>Build > Rebuild Project</bold> from the main menu.
