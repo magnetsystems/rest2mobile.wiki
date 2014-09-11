@@ -1,8 +1,7 @@
 * [[Home]]
-* [[Generating REST code (a 30-second view)]]
+* [[rest2mobile in 1 minute]]
 * iOS development
   * [[Getting started|Getting started (iOS)]]
-
 * Android development
   * [[Getting started|Getting started (Android)]]
 
