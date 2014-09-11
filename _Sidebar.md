@@ -4,6 +4,7 @@
   * [[Getting started|Getting started (iOS)]]
 * Android development
   * [[Getting started|Getting started (Android)]]
+  * [[Generating rest2mobile code|Generating rest2mobile code (Android)]]
 
 <!---
 * [[Developing an App with r2m|DevelopingWithR2M]]
