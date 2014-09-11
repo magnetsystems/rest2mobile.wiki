@@ -4,11 +4,29 @@ Make sure you have the following installed on your development system:
 * Android Studio or IntelliJ IDEA (latest versions)
 * Android minSDKVersion value of 16 or later
 
+## Set up your development system
+
 To set up your development system to use the plugin:
 
-1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-android/releases
+1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-android/releases.
+2. Install the plugin as per the Android Studio and IntelliJ IDEA instructions.
 2. Install the rest2mobile CLI (r2m) as described [here](https://github.com/magnetsystems/r2m-cli/wiki/Install-r2m).
 3. Update your build file so Gradle grabs the rest2mobile SDK as described [here](https://github.com/magnetsystems/r2m/wiki/Update-the-build-file-%28Android%29).
+
+## Install the plugin (Android Studio)
+
+To install the rest2mobile plugin from your local workstation
+
+1. Run Android Studio.
+2. From the menu bar, select **Android Studio > Preferences**.
+3. In the lefthand list, scroll down to the **IDE Settings** section and select **Plugins**.
+4. In the lower righthand corner of the **Plugins** pane, click **Install plugin from disk**.
+5. Browse to the the downloaded plugin package, and double-click it to select it.
+6. Restart Android Studio.
+
+## Run the plugin
+
+After the installation, a Magnet menu appears in the menu bar. To start the plugin, select **Magnet > Rest Controller**.
 
 <!---
 ## Get the rest2mobile plugin
@@ -25,17 +43,5 @@ To install the rest2mobile plugin from the JetBrains repository
 5. At the top left of the **Browse JetBrains Plugins** dialog, use the search box to search for Magnet. 
 6. You should see **Magnet r2m Plugin** in the list. Install this plugin, then restart Android Studio.
 
-## Install the plugin (Android Studio)
 
-To install the rest2mobile plugin from your local workstation
-
-1. Run Android Studio.
-2. From the menu bar, select **Android Studio > Preferences**.
-3. In the lefthand list, scroll down to the **IDE Settings** section and select **Plugins**.
-4. In the lower righthand corner of the **Plugins** pane, click **Install plugin from disk**.
-5. Browse to the the downloaded plugin package, and double-click it to select it.
-6. Restart Android Studio.
-
-## Verifying the Installation
-If the installation is successful, a new Magnet menu item appears in the Android Studio menu bar. To start the plugin, select Magnet > Rest Controller.
 --->
