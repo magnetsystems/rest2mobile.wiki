@@ -2,9 +2,11 @@ To develop an Android app using rest2mobile, run the rest2mobile plugin to gener
 
 This topic is the entry point for a "class" that covers the following tasks:
 
-* [[Generating rest2mobile code]]
-* [[Updating the build file]]
-* [[Sending a REST request]]
-* [[Accessing JSON data]]
+* [[Generate rest2mobile code]]
+* [[Update the build file]]
+<!---
+* [[Send a REST request]]
+* [[Access JSON data]]
+--->
 
 To follow the class start to finish, click Running the Plugin. You can also skip through the lessons, depending on your interests, using the links in the sidebar.
