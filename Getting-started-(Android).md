@@ -4,7 +4,8 @@
 * Network access. The generated code uses the Magnet SDK, which is only available for R2M from the Maven repository.
 * Android minSDKVersion value of 16 or later.
 
-## Getting the rest2mobile Plugin
+<!---
+## Getting the rest2mobile plugin
 The R2M plugin package for Android is available in the IntelliJ JetBrains plugin repository, or you can download from this Github site it to your workstation.
 
 ## Installing the plugin
@@ -29,3 +30,4 @@ The R2M plugin package for Android is available in the IntelliJ JetBrains plugin
 
 ## Verifying the Installation
 If the installation is successful, a new Magnet menu item appears in the Android Studio menu bar. To start the plugin, select Magnet > Rest Controller.
+--->
