@@ -6,6 +6,10 @@
 * Android development
   * [[Get started|Get started (Android)]]
   * [[Generate rest2mobile code]]
+* JavaScript development
+  * [[Get started|Get started (JavaScript)]]
+  * [[Generate the code with the gen command]]
+
 
 <!---
 * [[Develop an app with rest2mobile]]
