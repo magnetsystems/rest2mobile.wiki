@@ -4,7 +4,7 @@
   * [[Getting started|Getting started (iOS)]]
 
 * Android development
-  * [[Getting started with the Android Studio/IntelliJ plugin]]
+  * [[Getting started|Getting started (Android]]
 
 <!---
 * [[Developing an App with r2m|DevelopingWithR2M]]
@@ -14,4 +14,3 @@
   * Accessing the JSON data
 * Feedback
 -->
-[Getting started with the Xcode plugin]:https://github.com/magnetsystems/r2m-plugin-ios/wiki/Getting-started
