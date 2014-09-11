@@ -10,6 +10,7 @@
   * [[Get started|Get started (JavaScript)]]
   * [Generate the code with the gen command](https://github.com/magnetsystems/r2m-cli/wiki/Generate-the-code-with-the-gen-command)
   * [[JavaScript samples]]
+  * [[Building and unit testing JS code with grunt commands]]
 
 
 <!---
