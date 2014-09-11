@@ -4,7 +4,7 @@
 * Android Studio or IntelliJ IDEA (latest versions)
 * Android minSDKVersion value of 16 or later
 
-## Set up your development system
+## Set up your development environment:
 
 To set up your development system to use the plugin:
 
