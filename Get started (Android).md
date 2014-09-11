@@ -15,21 +15,15 @@ To set up your development system to use the plugin:
 
 ## Run the plugin
 
-After the installation, a Magnet menu appears in the menu bar. To start the plugin, select **Magnet > Rest Controller**.
+After the installation, a Magnet menu appears in the menu bar. To start the plugin, select **Magnet > REST Controller**.
 
 <!---
 ## Get the rest2mobile plugin
-The rest2mobile plugin is available in the IntelliJ JetBrains plugin repository, or you can download from this Github site it to your workstation.
-
-## Install the plugin (IntelliJ)
-
-To install the rest2mobile plugin from the JetBrains repository
+The rest2mobile plugin is available in the IntelliJ JetBrains plugin repository. To install it:
 
 1. Run Android Studio or IntelliJ IDEA.
 2. Select **Android Studio > Preferences** or **IntelliJ IDEA > Preferences**.
 3. Under **IDE Settings** section, click **Plugins**.
 4. Search for Magnet, select the Magnet rest2mobile plugin, and click **Install JetBrains plugin**.
 5. Restart Android Studio.
-
-
 --->
