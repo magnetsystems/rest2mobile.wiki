@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Generating REST code]]
 * iOS development
-  * [[Getting started with the Xcode plugin]]
+  * [[Getting started|Getting started (iOS)]]
 
 * Android development
   * [[Getting started with the Android Studio/IntelliJ plugin]]
