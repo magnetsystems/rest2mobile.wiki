@@ -21,7 +21,7 @@ rest2mobile provides plugins for Android Studio/IntelliJ IDEA and Xcode. To down
 
 
 [website]: http://developer.magnet.com
-[techdoc]: https://github.com/magnetsystems/r2m/wiki
+[techdoc]: https://github.com/magnetsystems/rest2mobile/wiki
 [r2m-plugin-android]:https://github.com/magnetsystems/r2m-plugin-android/
 [r2m-plugin-ios]:https://github.com/magnetsystems/r2m-plugin-ios/
 [r2m-cli]:https://github.com/magnetsystems/r2m-cli/
