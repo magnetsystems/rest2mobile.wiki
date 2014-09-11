@@ -10,7 +10,7 @@ To run the plug, from the main menu select <bold>Magnet > Rest Controller</bold>
 This screenshot shows an example of the plugin running in the Mac OS X version of Android Studio:
 ![r2m plugin example](https://github.com/magnetsystems/r2m/wiki/images/r2m_plugin_screen.png)
 
-The following table explains each field and control:
+This table explains each field and control:
 
 <table>
 <thead>
@@ -107,7 +107,7 @@ The following table explains each field and control:
 </tbody>
 </table>
 
-### Generating and viewing code
+### Generate and view code
 
 Once you enter the example REST parameters for the web service, click <bold>Test API</bold> to test the request and results. Once you have a successful request, you can generate code. If you want to change some aspect of the request later on, all you have to do is enter new REST parameters and JSON responses and re-generate the code.
 
@@ -136,7 +136,7 @@ After you click <bold>Generate Service</bold>, you should see the generated code
             </dd>
         </dl>
 <!---
-        To learn more about making REST requests with the generated code, see [Send a REST request|SendRESTRequest]]
+        To learn more about making REST requests with the generated code, see [[Send a REST request]]
 --->
     </dd>
     <dt>
@@ -146,15 +146,12 @@ After you click <bold>Generate Service</bold>, you should see the generated code
         Contains Java bean classes for structured JSON data.
     </dd>
 <!---
-    To learn more about accessing JSON data with the Java beans, see [[Access JSON Data|AccessJSON]]
+    To learn more about accessing JSON data with the Java beans, see [[Access JSON Data]]
 --->
 </dl>
 <table>
-
-<!---
     <tr>
-        <td style="width:50%;">Previous:[[Developing an App With r2m|DevelopingWithR2M]]</td>
-        <td style="width:50%;">[[Update the Build File|UpdateBuildFile]]:Next</td>
+        <td style="width:50%;">Previous:[[Develop an app with rest2mobile]]</td>
+        <td style="width:50%;">[[Update the build file (Android)]]:Next</td>
     </tr>
---->
 </table>
