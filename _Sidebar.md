@@ -9,7 +9,7 @@
 * JavaScript development
   * [[Get started|Get started (JavaScript)]]
   * [Generate the code with the gen command](https://github.com/magnetsystems/r2m-cli/wiki/Generate-the-code-with-the-gen-command)
-  *[[JavaScript samples]]
+  * [[JavaScript samples]]
 
 
 <!---
