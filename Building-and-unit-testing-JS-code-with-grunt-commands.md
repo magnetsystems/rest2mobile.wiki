@@ -1,5 +1,3 @@
-## Grunt commands
-
 After installation of [grunt](http://gruntjs.com), use these commands to build API documentation and run the jasmine-node unit tests.
 
 ```
