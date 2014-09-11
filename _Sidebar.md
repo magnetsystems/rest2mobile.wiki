@@ -8,7 +8,7 @@
   * [[Generate rest2mobile code]]
 * JavaScript development
   * [[Get started|Get started (JavaScript)]]
-  * [[Generate the code with the gen command]]
+  * [Generate the code with the gen command](https://github.com/magnetsystems/r2m-cli/wiki/Generate-the-code-with-the-gen-command)
 
 
 <!---
