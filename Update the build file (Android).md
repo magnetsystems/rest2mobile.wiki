@@ -5,7 +5,7 @@ The generated rest2mobile code depends on three libraries that aren't specified 
 1. *com.google.android:android:4.1.1.4*<br>
    An Android library that's available in the central Maven repository.
 
-2. *com.magnet:magnet-sdk-android:2.3.1-SNAPSHOT@aar*<br>
+2. *com.magnet:com.magnet:r2m-sdk-android:1.0.0@aar*<br>
    The rest2mobile SDK library, available as an Android archive in the central Maven repository.
 
 3. The rest2mobile library, available from GitHub.
