@@ -1,7 +1,7 @@
 To use the rest2mobile plugin, update the Podfile with these commands:
 
     platform :ios, '7.0'
-    pod 'MagnetMobileServer', :git => 'https://github.com/magnetsystems/rest2mobile-SDK-for-iOS.git'
+    pod 'MagnetMobileServer', :git => 'https://github.com/magnetsystems/r2m-sdk-ios.git'
 
 Now run:
   
