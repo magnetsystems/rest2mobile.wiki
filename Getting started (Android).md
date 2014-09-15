@@ -1,4 +1,7 @@
-## System Requirements
+## Overview
+To get started, first ensure you have all the prerequisites, then go to the topic for your development environment. Each of these topics describes how to download and configure the rest2mobile software and generate code for your particular development environment. You can also skip directly to a topic by clicking one of the links on the sidebar.
+
+## Prerequisites
 
 * Java JDK 1.6 or later
 * Supported development environment, as described in the following sections
