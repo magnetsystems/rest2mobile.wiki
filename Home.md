@@ -14,7 +14,7 @@ In your mobile app code, you call the generated methods with type-safe entities 
 
 ### rest2mobile Plugins
 
-rest2mobile provides plugins for Android Studio/IntelliJ IDEA and Xcode. To download the plugins:
+rest2mobile provides plugins for Android Studio/IntelliJ IDEA and Xcode. For information about the plugins, go to:
 
 * [rest2mobile plugin for Android Studio/IntelliJ IDEA][r2m-plugin-android]
 * [rest2mobile plugin for Xcode][r2m-plugin-ios]
