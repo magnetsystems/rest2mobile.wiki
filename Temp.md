@@ -53,6 +53,6 @@ Once you've set up your Android project to use the SDK, build your app:
 <pre>
 $ ant clean debug
 </pre>    
-# Reference documentation
+## Reference documentation
 [Javadoc]
 (https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html)
