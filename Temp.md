@@ -1,13 +1,6 @@
-## Build Tools Supported
+## Building Android Apps with Eclipse or Ant
 
-* Android Studio version 0.8.6 and later
-* Eclipse
-* Apache Ant
-
-## Prerequisites:
-
-* Java JDK 1.6 or later
-* Android SDK version 4.1.2 (API Level 16) or later
+This topic describes how to use the rest2mobile SDK library with Android projects in Eclipse or Ant.
 
 ## Building an Android App with the SDK, Using Eclipse
 To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a library project:
