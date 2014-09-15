@@ -44,7 +44,7 @@ workspace/
 
 1. Open a command prompt, then navigate to the directory that contains your Android project.
 2. Enter the following command:<br>
-<code>$ android update project --path . --library ../magnetlib-1.0.0<br>
+<code>$ android update project --path . --library ../magnetlib-1.0.0</code><br>
 For *target-id*, substitute the API level you're using for your Android project.
 
 The command updates your Android manifest and Ant build files to use the rest2mobile SDK.
