@@ -2,12 +2,12 @@
 * [[rest2mobile in 1 minute]]
 * iOS development
   * [[Get started|Get started (iOS)]]
-  * [[Generate rest2mobile code]]
+  * [[Generate rest2mobile code| r2m-generate-code-android]]
 * Android development
   * [[Getting started| r2m-starting-android]]
   * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
   * [[Building with Eclipse or Ant| r2m-android-library-project]]
-  * [[Generating Code in Android Studio| Generate-rest2mobile-code]]
+  * [[Generating Code in Android Studio| r2m-generate-code-android]]
   * [[Generating Code for Eclipse or Ant| r2m-generate-code-eclipse-ant]]
   * [[API documentation| https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html]]
 * JavaScript development
