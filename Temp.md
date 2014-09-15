@@ -1,18 +1,16 @@
-# License 
+## License 
 The Magnet Mobile Server SDK for Android is licensed under the terms of the [Magnet Software License Agreement](http://www.magnet.com/resources/tos.html). See [LICENSE](https://github.com/magnetsystems/magnet-sdk-android/blob/master/LICENSE) file for full details.
 
-# Build Tools Supported
-
+## Build Tools Supported
 * Android Studio version 0.8.6 and later
 * Eclipse
 * Apache Ant
 
-# Prerequisites:
-
+## Prerequisites:
 * Java JDK 1.6 or later
 * Android SDK version 4.1.2 (API Level 16) or later
 
-# Building an Android App with the SDK, Using Eclipse
+## Building an Android App with the SDK, Using Eclipse
 To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a library project:
 1. Select **File > Import** from the menu bar, then select **Android > Existing Android Code Into Workspace**.
 2. Click **Next**, then click **Browse** to search for rest2mobile Android SDK folder.
@@ -27,7 +25,7 @@ To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a l
 6. Select *magnetlib-1.0.0*, click **OK** to accept the added library, then click **OK** again to close<br>
    the **Properties** dialog.
 
-# Building an Android App with the SDK, using Ant
+## Building an Android App with the SDK, using Ant
 To build an Android app that uses the rest2mobile SDK using Ant, you need to update your Android project to use the SDK, using the **android** command-line tool that comes with the Android SDK. Put the <code>magnetlib-1.0.0</code> directory that comes with the download at the same level as your Android project directory. For example, suppose your Android project has the following organization:
 <pre>
 workspace/
@@ -39,9 +37,7 @@ workspace/
     android_project/
     magnetlib-1.0.0/
 </pre>
-
 **To set up your Android project to use the rest2mobile SDK library:**
-
 1. Open a command prompt, then navigate to the directory that contains your Android project.
 2. Enter the following command:<br>
 <code>$ android update project --path . --library ../magnetlib-1.0.0<br>
