@@ -35,4 +35,5 @@ dependencies {
 
 ### Rebuild the project
 
-Once you update the build.gradle file, rebuild your project by selecting <b>Build > Rebuild Project</b> from the main menu.
+Once you update the build.gradle file, rebuild your project by selecting<br>
+<b>Build > Rebuild Project</b> from the main menu.
