@@ -1,12 +1,15 @@
-## System requirements
+## System Requirements
 
 * Java JDK 1.6 or later
-* Android Studio or IntelliJ IDEA (latest versions)
+* Supported development environment, as described in the following sections
 * Android minSDKVersion value of 16 or later
 
 ## Supported development environments
-The rest2mobile SDK for Android works with the following development environments:
 
+* [Android Studio](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-studio-plugin)
+* [IntelliJ IDEA](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-studio-plugin)
+* [Eclipse](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-library-project) 
+* [Ant](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-library-project)
 
 To set up your development system to use the plugin:
 
@@ -21,17 +24,6 @@ To set up your development system to use the plugin:
 After the installation, a Magnet menu appears in the menu bar. To start the plugin, select **Magnet > REST Controller**.
 
 **Next:** [[Generate rest2mobile code | Generate-rest2mobile-code ]]
-
-<!---
-## Get the rest2mobile plugin
-The rest2mobile plugin is available in the IntelliJ JetBrains plugin repository. To install it:
-
-1. Run Android Studio or IntelliJ IDEA.
-2. Select **Android Studio > Preferences** or **IntelliJ IDEA > Preferences**.
-3. Under **IDE Settings** section, click **Plugins**.
-4. Search for Magnet, select the Magnet rest2mobile plugin, and click **Install JetBrains plugin**.
-5. Restart Android Studio.
---->
 
 [website]: http://developer.magnet.com
 [techdoc]: https://github.com/magnetsystems/rest2mobile/wiki
