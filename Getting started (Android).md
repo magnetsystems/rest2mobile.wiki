@@ -4,7 +4,9 @@
 * Android Studio or IntelliJ IDEA (latest versions)
 * Android minSDKVersion value of 16 or later
 
-## Set up your development environment:
+## Supported development environments
+The rest2mobile SDK for Android works with the following development environments:
+
 
 To set up your development system to use the plugin:
 
