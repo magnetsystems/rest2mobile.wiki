@@ -6,10 +6,10 @@
 
 ## Supported development environments
 
-* [Android Studio](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-studio-plugin)
-* [IntelliJ IDEA](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-studio-plugin)
-* [Eclipse](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-library-project) 
-* [Ant](https://github.com/magnetsystems/r2m-plugin-android/wiki/r2m-android-library-project)
+* [Android Studio](https://github.com/magnetsystems/rest2mobile/wiki/r2m-android-studio-plugin)
+* [IntelliJ IDEA](https://github.com/magnetsystems/rest2mobile/wiki/r2m-android-studio-plugin)
+* [Eclipse](https://github.com/magnetsystems/rest2mobile/wiki/r2m-android-library-project) 
+* [Ant](https://github.com/magnetsystems/rest2mobile/wiki/r2m-android-library-project)
 
 To set up your development system to use the plugin:
 
