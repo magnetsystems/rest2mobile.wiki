@@ -7,7 +7,7 @@
   * [[Getting started| Getting started (Android)]]
   * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
   * [[Building with Eclipse or Ant| r2m-android-library-project]]
-  * [[Generate rest2mobile code]]
+  * [[Generating Code in Android Studio]]
 * JavaScript development
   * [[Get started|Get started (JavaScript)]]
   * [Generate the code with the gen command](https://github.com/magnetsystems/r2m-cli/wiki/Generate-the-code-with-the-gen-command)
