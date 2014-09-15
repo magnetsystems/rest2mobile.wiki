@@ -2,6 +2,9 @@
 
 This topic describes how to build Android apps with the rest2mobile SDK, using Eclipse or Ant. For these build environments, you have to configure your Android project to use the rest2mobile SDK library as an Android library project.
 
+## Downloading the Software
+To download the software
+
 ### Building with Eclipse
 To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a library project:
 
