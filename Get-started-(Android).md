@@ -9,8 +9,9 @@
 To set up your development system to use the plugin:
 
 1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-android/releases.
-2. Install the plugin as per the [Android Studio](https://github.com/magnetsystems/r2m/wiki/Install-the-plugin-in-Android-Studio) and IntelliJ IDEA instructions.
-3. Update your build file so Gradle grabs the rest2mobile SDK as described [here](https://github.com/magnetsystems/r2m/wiki/Update-the-build-file-%28Android%29).
+2. Install the plugin. See [Android Studio and IntelliJ IDEA instructions] 
+   (https://github.com/magnetsystems/r2m/wiki/Install-the-plugin-in-Android-Studio).
+3. Update the Gradle build file to use the rest2mobile SDK See [Update the build file (Android)](https://github.com/magnetsystems/r2m/wiki/Update-the-build-file-%28Android%29).
 
 ## Run the plugin
 
