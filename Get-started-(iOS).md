@@ -1,6 +1,6 @@
 ### System Requirements
 
-* Mac OS X Mountain Lion or later
+* Mac OS X Mavericks or later
 * Xcode 5.0.1
 * CocoaPods
 * Git 1.8.0 or later
