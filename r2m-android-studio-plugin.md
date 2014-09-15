@@ -1,0 +1,1 @@
+## rest2mobile Android Studio Plugin
