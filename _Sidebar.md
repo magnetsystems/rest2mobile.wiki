@@ -9,6 +9,7 @@
   * [[Building with Eclipse or Ant| r2m-android-library-project]]
   * [[Generating Code in Android Studio| Generate-rest2mobile-code]]
   * [[Generating Code for Eclipse or Ant| r2m-generate-code-eclipse-ant]]
+  * [[API documentation| https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html]]
 * JavaScript development
   * [[Get started|Get started (JavaScript)]]
   * [Generate the code with the gen command](https://github.com/magnetsystems/r2m-cli/wiki/Generate-the-code-with-the-gen-command)
