@@ -6,6 +6,7 @@
 * Android development
   * [[Getting started| Getting started (Android)]]
   * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
+  * [[Building with Eclipse or Ant| r2m-android-library-project]]
   * [[Generate rest2mobile code]]
 * JavaScript development
   * [[Get started|Get started (JavaScript)]]
