@@ -2,10 +2,10 @@ To use the generated code with your Android app, you need to make a small modifi
 
 The generated rest2mobile code depends on three libraries that aren't specified in the normal Android dependencies:
 
-1. *com.google.android:android:4.1.2*<br>
+1. <code>com.google.android:android:4.1.2</code><br>
    An Android library that's available in the central Maven repository.
 
-2. *com.magnet:com.magnet:r2m-sdk-android:1.0.0@aar*<br>
+2. <code>com.magnet:com.magnet:r2m-sdk-android:1.0.0@aar</code><br>
    The rest2mobile SDK library, available as an Android archive in the central Maven repository.
 
 3. The rest2mobile library, available from GitHub.
