@@ -1,3 +1,4 @@
+## Generating Code in Android Studio
 The rest2mobile plugin generates code from a REST example. The input is either a full, working REST URL, or the base URL, paths, query parameters, and HTTP headers for an actual REST URL. If you want, you can specify the expected JSON response, but you can also test the REST request in the plugin and then use the returned JSON as the expected response.
 
 Even though you use an actual example for the request and the JSON, the generated code is parameterized. The method signature for sending the REST request allows you to specify paths, query parameters, and HTTP headers at runtime. The code automatically unmarshalls the JSON into Java objects for structured data and Java primitives for simple data.
