@@ -7,7 +7,7 @@
   * [[Getting started| Getting started (Android)]]
   * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
   * [[Building with Eclipse or Ant| r2m-android-library-project]]
-  * [[Generating Code in Android Studio! Generate-rest2mobile-code]]
+  * [[Generating Code in Android Studio| Generate-rest2mobile-code]]
   * [[Generating Code for Eclipse or Ant]]
 * JavaScript development
   * [[Get started|Get started (JavaScript)]]
