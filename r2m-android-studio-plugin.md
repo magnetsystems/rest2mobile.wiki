@@ -1,6 +1,8 @@
 ## Using the Android Studio Plugin
 
 The rest2mobile Android Studio plugin allows you to generate rest2mobile code without exiting or transferring from your Android IDE. To use the plugin, you enter a sample REST request and the JSON you expect to receive. The plugin responds by generating the code you need to send REST requests and retrieve JSON data.
+
+The Android Studio Plugin also supports IntelliJ IDEA.
  
 To set up your Android Studio installation to use the plugin:
 
