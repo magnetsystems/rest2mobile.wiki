@@ -18,6 +18,8 @@ To set up your development system to use the plugin:
 
 After the installation, a Magnet menu appears in the menu bar. To start the plugin, select **Magnet > REST Controller**.
 
+**Next:** [[Generate rest2mobile code | Generate-rest2mobile-code ]]
+
 <!---
 ## Get the rest2mobile plugin
 The rest2mobile plugin is available in the IntelliJ JetBrains plugin repository. To install it:
