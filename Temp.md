@@ -28,32 +28,31 @@ To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a l
    the **Properties** dialog.
 
 # Building an Android App with the SDK, using Ant
-To build an Android app that uses the rest2mobile SDK using Ant from the command line, you need to configure the SDK as an Android library project and then update your Android project to use the SDK. You should ensure that the rest2mobile SDK library project is in a folder that's a direct child of the same folder that contains your Android project. For example, if your Android project is in the directory
+To build an Android app that uses the rest2mobile SDK using Ant, you need to update your Android project to use the SDK, using the **android** command-line tool that comes with the Android SDK. Put the <code>magnetlib-1.0.0</code> directory that comes with the download at the same level as your Android project directory. For example, suppose your Android project has the following organization:
 <pre>
 workspace/
     android_project/
 </pre>
-then you should set up the rest2mobile SDK library project to use the structure
+Put the rest2mobile SDK library in <code>workspace/magnetlib-1.0.0</code>: 
 <pre>
 workspace/
     android_project/
     magnetlib-1.0.0/
 </pre>
 
-**To set up the rest2mobile
--
--    $ android update project --path . --library ../magnetlib-1.0.0 --target <target-id>
--
--For Windows:
--
--    $ android.bat update project --path . --library ..\magnetlib-1.0.0 --target <target-id>
--
--Note: "--target" option is required for "android" command for new projects. For more details, refer to Android Developer Guide, [Managing Project from Command Line] (http://developer.android.com/tools/projects/projects-cmdline.html).
--
--Build your app with ANT:
--
--    $ ant clean debug
--    
--### Document
--
--[Javadoc](https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html)
+**To set up your Android project to use the rest2mobile SDK library:**
+
+1. Open a command prompt, then navigate to the directory that contains your Android project.
+2. Enter the following command:<br>
+<code>$ android update project --path . --library ../magnetlib-1.0.0<br>
+For *target-id*, substitute the API level you're using for your Android project.
+
+The command updates your Android manifest and Ant build files to use the rest2mobile SDK.
+
+Once you've set up your Android project to use the SDK, build your app:
+<pre>
+$ ant clean debug
+</pre>    
+# Reference documentation
+[Javadoc]
+(https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html)
