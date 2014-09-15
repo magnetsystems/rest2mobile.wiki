@@ -41,6 +41,7 @@ workspace/
     magnetlib-1.0.0/
 </pre>
 **To set up your Android project to use the rest2mobile SDK library:**
+
 1. Open a command prompt, then navigate to the directory that contains your Android project.
 2. Enter the following command:<br>
 <code>$ android update project --path . --library ../magnetlib-1.0.0<br>
