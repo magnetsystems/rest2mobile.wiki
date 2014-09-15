@@ -4,7 +4,7 @@
   * [[Get started|Get started (iOS)]]
   * [[Generate rest2mobile code]]
 * Android development
-  * [[Get started|Get started (Android)]]
+  * [[Getting started|Get started (Android)]]
   * [[Generate rest2mobile code]]
 * JavaScript development
   * [[Get started|Get started (JavaScript)]]
