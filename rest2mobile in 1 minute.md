@@ -12,7 +12,12 @@ For example, to generate the code for sending REST requests to Google Maps and g
 
 When you put this into the plugin, you can generate the native code that sends the request and puts the result into primitives and objects from which you can get individual pieces of data.
 
-The [r2m-examples](https://github.com/magnetsystems/r2m-examples) GitHub repository contains several REST URL examples that access widely-used REST services. Try them out in the rest2mobile plugin to see the results.
+The [r2m-examples](https://github.com/magnetsystems/r2m-examples) GitHub repository contains several REST URL examples that access widely-used REST services. Try them out in the rest2mobile plugin to see the results:
+
+* [rest2mobile plugin for Android Studio/IntelliJ IDEA][r2m-plugin-android]
+* [rest2mobile plugin for Xcode][r2m-plugin-ios]
+
+To use the examples with JavaScript, use the [rest2mobile CLI (r2m)][r2m-cli].
 
 [website]: http://developer.magnet.com
 [techdoc]: https://github.com/magnetsystems/rest2mobile/wiki
