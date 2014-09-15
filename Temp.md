@@ -1,6 +1,3 @@
-## License 
-The Magnet Mobile Server SDK for Android is licensed under the terms of the [Magnet Software License Agreement](http://www.magnet.com/resources/tos.html). See [LICENSE](https://github.com/magnetsystems/magnet-sdk-android/blob/master/LICENSE) file for full details.
-
 ## Build Tools Supported
 
 * Android Studio version 0.8.6 and later
