@@ -38,4 +38,4 @@ dependencies {
 Once you update the build.gradle file, rebuild your project by selecting<br>
 <b>Build > Rebuild Project</b> from the main menu.
 
-**Next:** [[Generate-rest2mobile-code | Generate rest2mobile code ]]
+**Next:** [[Generate rest2mobile code | Generate-rest2mobile-code ]]
