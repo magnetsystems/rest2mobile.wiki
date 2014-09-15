@@ -9,4 +9,5 @@ After downloading the plugin from https://github.com/magnetsystems/r2m-plugin-an
 You should now see Magnet on the menu bar. To run the plugin, select<br>
 **Magnet > REST Controller**.
 
-* [[Getting Started (Android) | https://github.com/magnetsystems/rest2mobile/wiki/Get-started-(Android)]]
+* [[Getting Started (Android) | Get-started-(Android)]]
+* [[Update the build file (Android) | Update-the-build-file(Android)]]
