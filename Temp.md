@@ -2,16 +2,19 @@
 The Magnet Mobile Server SDK for Android is licensed under the terms of the [Magnet Software License Agreement](http://www.magnet.com/resources/tos.html). See [LICENSE](https://github.com/magnetsystems/magnet-sdk-android/blob/master/LICENSE) file for full details.
 
 ## Build Tools Supported
+
 * Android Studio version 0.8.6 and later
 * Eclipse
 * Apache Ant
 
 ## Prerequisites:
+
 * Java JDK 1.6 or later
 * Android SDK version 4.1.2 (API Level 16) or later
 
 ## Building an Android App with the SDK, Using Eclipse
 To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a library project:
+
 1. Select **File > Import** from the menu bar, then select **Android > Existing Android Code Into Workspace**.
 2. Click **Next**, then click **Browse** to search for rest2mobile Android SDK folder.
 3. Navigate to the folder where you downloaded the rest2mobile Android SDK, usually<br>
