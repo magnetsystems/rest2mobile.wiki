@@ -7,5 +7,3 @@ After downloading the plugin from https://github.com/magnetsystems/r2m-plugin-an
 6. Restart Android Studio.
 
 You should now see Magnet on the menu bar. To run the plugin, select *Magnet > REST Controller*.
-
-Note that you must have the rest2mobile CLI installed to use the plugin, and you must update the build file. For instructions, see [Get started](https://github.com/magnetsystems/r2m/wiki/Get-started-(Android)).
