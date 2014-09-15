@@ -1,7 +1,7 @@
 * [[Home]]
 * [[rest2mobile in 1 minute]]
 * iOS development
-  * [[Get started|Get started (iOS)]]
+  * [[Getting started| r2m-starting-ios]]
   * [[Generate rest2mobile code| r2m-generate-code-android]]
 * Android development
   * [[Getting started| r2m-starting-android]]
