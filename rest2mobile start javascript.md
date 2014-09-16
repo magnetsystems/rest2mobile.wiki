@@ -20,7 +20,7 @@ To set up your development environment, start by downloading <code>r2m</code> an
 
 1. To download <code>r2m</code>, open a terminal and enter the following command:<br>
 brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew/r2m.rb</pre>
-(To obtain <code>brew</code>, go to <code>http://brew.sh/</code>.
+(To obtain <code>brew</code>, go to <code>http://brew.sh/</code>).
 2. To download the rest2mobile library,
 
 **For Windows**
