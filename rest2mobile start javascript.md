@@ -17,7 +17,7 @@ You can develop JavaScript apps with rest2mobile on the following platforms:
 
 ### Mac OS X or Linux
 
-1. Install <code>r2m</code> by opening a terminal and entering the following command:
+1. Install <code>r2m</code> by opening a terminal and entering the following command:<br>
 brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew/r2m.rb</pre>
 (To obtain <code>brew</code>, go to <code>http://brew.sh/</code>.
 
@@ -25,9 +25,9 @@ brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew
 1. Download the latest release of the <code>r2m</code> zip file from<br>
 <code>https://github.com/magnetsystems/r2m-cli/releases</code>. 
 2. Unzip the rest2mobile zip file and add r2m to the path.
-3. Import the rest2mobile SDK:
-   * For PhoneGap or a web app, instructions are [here](https://github.com/magnetsystems/rest2mobile/wiki/Import-the-SDK-(PhoneGap-web-app)).
-   * For Node.js apps, instructions are [here](https://github.com/magnetsystems/rest2mobile/wiki/Import-the-SDK-into-your-Node.js-app).
+3. Download the rest2mobile SDK:
+   * For a PhoneGap or web app: .
+   * For a Node.js app: .
 
 ## Run r2m
 
