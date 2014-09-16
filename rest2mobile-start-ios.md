@@ -23,6 +23,7 @@ To set up your development environment to use the plugin:
  3. Open a terminal. At the command line enter the following:
 <pre> 
     $ pod install</pre> 
+
 ## Run the plugin
 
 After the installation, a Magnet menu appears in the menu bar. To start the plugin, select<br> **Magnet > REST Controller**.
