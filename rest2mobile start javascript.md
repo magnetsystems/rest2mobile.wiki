@@ -21,7 +21,7 @@ To set up your development environment, start by downloading <code>r2m</code> an
 1. To download <code>r2m</code>, open a terminal and enter the following command:<br>
 brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew/r2m.rb</pre>
 (To obtain <code>brew</code>, go to <code>http://brew.sh/</code>).
-2. To download the rest2mobile library,
+2. To download the rest2mobile library, [[junk]]
 
 **For Windows**
 
@@ -29,8 +29,8 @@ brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew
 <code>https://github.com/magnetsystems/r2m-cli/releases</code>. 
 2. Unzip the rest2mobile zip file to a directory, then add *directory*/bin to your path.
 3. Download the rest2mobile SDK:
-   * For a PhoneGap or web app: .
-   * For a Node.js app: .
+   * For a PhoneGap or web app:  [[junk]].
+   * For a Node.js app:  [[junk]].
 
 For all platforms, you can test your installation by opening a terminal and entering the following command:<br>
 <code>r2m</code>.
