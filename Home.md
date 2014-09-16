@@ -23,7 +23,7 @@ rest2mobile also supports Android development with the Eclipse IDE and with the 
 ### rest2mobile for JavaScript
 rest2mobile supports JavaScript for mobile web apps with the <code>r2m</code> command-line tool. 
 
-[[test link| r2m-cli/Install-r2m]]
+[[test link| r2m-cli/wiki/Install-r2m]]
 
 [website]: http://developer.magnet.com
 [techdoc]: https://github.com/magnetsystems/rest2mobile/wiki
