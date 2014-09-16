@@ -19,13 +19,10 @@ To set up your development environment to use the plugin:
  2. Enter the following lines:
 <pre>
     platform :ios, '7.0'
-    pod 'MagnetMobileServer', :git => 'https://github.com/magnetsystems/r2m-sdk-ios.git'
-</pre>
- 3. Open a terminal. To install the rest2mobile SDK, at the command line enter the following:
+    pod 'MagnetMobileServer', :git => 'https://github.com/magnetsystems/r2m-sdk-ios.git'</pre>
+ 3. Open a terminal. At the command line enter the following:
 <pre> 
-    $ pod install
-</pre> 
-
+    $ pod install</pre> 
 ## Run the plugin
 
 After the installation, a Magnet menu appears in the menu bar. To start the plugin, select<br> **Magnet > REST Controller**.
