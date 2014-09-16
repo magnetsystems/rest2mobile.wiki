@@ -10,8 +10,9 @@ The updates to the build file add rest2mobile repositories and dependencies.
 
 **To install the Android Studio plugin:**
 
-1. Download the plugin from<br>
+1. Download the plugin <code>.zip</code> file from<br>
    <code>https://github.com/magnetsystems/r2m-plugin-android/releases</code>.
+2. 
 
 After the installation, a Magnet menu appears in the menu bar. 
 
