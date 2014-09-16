@@ -11,6 +11,9 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
 **Syntax:** <code>+Name *methodName*</code><br>
 **Description:**<br>
 **Required**. Specifies a name to assign to the method that <code>r2m</code> generates for the REST request. <code>r2m</code> generates a class definition for each specification file. You should specify a separate method name for each REST URL you have in the file. The name must conform to the requirements of the target platform. For example, if you're generating code to use with Android, the method name must be a valid Java name.
+**Example:**<br>
+<pre>
++Name getDistance</pre>
 
 ### Request section
 **Syntax:**<br>
@@ -75,7 +78,9 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
   </tr>
 </tbody>
 </table>
-
+**Example:**<br>
+<pre>
+http://maps.googleapis.com/maps/api/distancematrix/json?origins=Palo+Alto+CA&destinations=San+Francisco+CA</pre>
 ### Headers Section
 **Syntax:**<br>
 <pre>+Headers
@@ -84,6 +89,7 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
 ...</pre>
 **Description:**<br>
 Optional. HTTP headers, in the form of a key and a value. During code generation, the value is discarded. The key is added as an input argument to the method.
+**Example:**<br>
 
 ### Body Section
 **Syntax:**<br>
