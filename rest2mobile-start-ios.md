@@ -1,4 +1,4 @@
-## Getting Started (iOS)
+## Get Started (iOS)
 
 ### System Requirements
 
