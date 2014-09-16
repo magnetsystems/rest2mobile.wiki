@@ -12,11 +12,9 @@ To set up your Android Studio installation to use the plugin:
 3. Update the Gradle build file to use the rest2mobile SDK. See [Update the build file (Android)]
    (https://github.com/magnetsystems/r2m/wiki/Update-the-build-file-%28Android%29).
 
-## Run the plugin
+After the installation, a Magnet menu appears in the menu bar. 
 
-After the installation, a Magnet menu appears in the menu bar. To start the plugin, select **Magnet > REST Controller**.
-
-**Next:** [[Generate rest2mobile code | Generate-rest2mobile-code ]]
+**Next:** [[Generate Code in Android Studio| rest2mobile-generate-code-studio ]]
 
 [website]: http://developer.magnet.com
 [techdoc]: https://github.com/magnetsystems/rest2mobile/wiki
