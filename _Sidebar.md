@@ -4,7 +4,7 @@
   * [[Get Started (iOS)| rest2mobile-start-ios]]
   * [[Generate rest2mobile code| r2m-generate-code-android]]
 * Android development
-  * [[Getting Started with rest2mobile for Android| r2m-starting-android]]
+  * [[Get Started (Android)| rest2mobile-start-android]]
   * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
   * [[Building with Eclipse or Ant| r2m-android-library-project]]
   * [[Generating Code in Android Studio| r2m-generate-code-android]]
