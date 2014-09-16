@@ -9,17 +9,72 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
 
 ### Name section
 **Syntax:** <code>+Name *methodName*</code>
-``
+**Description:**<br>
+(Required). Specifies a name to assign to the method that <code>r2m</code> generates for the REST request. <code>r2m</code> generates a class definition for each specification file. You should specify a separate method name for each REST URL you have in the file. The name must conform to the requirements of the target platform. For example, if you're generating code to use with Android, the method name must be a valid Java name.
 
-(Required). The method name corresponds to the generated method. Otherwise r2m infers a name from the URL. It must be a valid method name for Android, Objective-C, or JavaScript.
-
-``
-+Request
-[Verb GET(default)|POST|PUT|DELETE|HEAD>] [HTTP(s)://]<host>[:port]<path, use {<name> as placeholder for path parameter}>[?<query parameters>]
-``
-
-(Required). Copy the HTTP request after *+Request*. Use {} to indicate path parameters. query and path parameters appear as method arguments. Until the *+Response* token is reached, r2m assumes that the *+Headers* and *+Body* paragraphs apply to the HTTP request.
-
+### Request section
+**Syntax:**<br>
+<pre>+Request<br>
+[GET|POST|PUT|DELETE|HEAD] *protocol*://*domain*/*path*?*queryParameters</pre>
+**Description:**<br>
+(Required). Specifies the REST request URI. The following table describes the URI syntax:<br>
+<table>
+<thead>
+  <tr>
+    <th>
+      Element
+    </th>
+    <th>
+      Meaning
+    </th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>
+      <code>[GET|POST|PUT|DELETE|HEAD]</code>
+    </td>
+    <td>
+      The HTTP request type. The default is <code>GET</code>.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>*protocol*</code>
+    </td>
+    <td>
+      <code>HTTP</code> or <code>HTTPS</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>*domain*</code>
+    </td>
+    <td>
+      The web domain.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>*path*</code>
+    </td>
+    <td>
+      The path for this specific REST request. To use a placeholder for a path component, surround the component
+      name with braces <code>{ }</code>. The resulting method for the REST request will have an input argument
+      with the same name as the name in braces.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>*queryParameters*</code>
+    </td>
+    <td>
+      Query parameters and sample values. Each query parameter is converted into an input argument for the
+      generated method.
+    </td>
+  </tr>
+</tbody>
+</table>
 ``
 +Headers
 <key>:<value>
