@@ -5,7 +5,7 @@
   * [[Generate Code in XCode| rest2mobile-generate-code-xcode]]
 * Android development
   * [[Get Started (Android)| rest2mobile-start-android]]
-  * [[Set UP Android Studio| rest2mobile-setup-studio]]
+  * [[Set Up Android Studio| rest2mobile-setup-studio]]
   * [[Set Up Eclipse or Ant| rest2mobile-setup-eclipse-ant]]
   * [[Generate Code in Android Studio| rest2mobile-generate-code-studio]]
   * [[Generate Code for Eclipse or Ant| rest2mobile-generate-code-eclipse-ant]]
