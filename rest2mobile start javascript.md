@@ -35,7 +35,7 @@ brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew
 2. Unzip the rest2mobile zip file to a directory, then add <code>*directory*/bin</code> to your path.
 3. Download the rest2mobile SDK:
   1. Navigate to the rest2mobile JavaScript repository: <code>https://github.com/magnetsystems/r2m-sdk-js</code>.
-  2. To obtain the SDK JavaScript file, open the **src* folder in the code view and then download<br>
+  2. To obtain the SDK JavaScript file, open the **src** folder in the code view and then download<br>
 <code>magnet-sdk.js</code>. If you have Git available on your workstation, you can also download the entire SDK
 by cloning the entire repository to your local workstation (**Hint:** Click on the clipboard under the **clone URL** box in the center right of the screen to copy the clone URL to your clipboard).
 
