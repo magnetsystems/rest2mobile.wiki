@@ -5,7 +5,7 @@
   * [[Generate Code in XCode| rest2mobile-generate-code-xcode]]
 * Android development
   * [[Get Started (Android)| rest2mobile-start-android]]
-  * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
+  * [[Install the Android Studio Plugin| rest2mobile-install-studio-plugin]]
   * [[Building with Eclipse or Ant| r2m-android-library-project]]
   * [[Generate Code in Android Studio| rest2mobile-generate-code-studio]]
   * [[Generating Code for Eclipse or Ant| r2m-generate-code-eclipse-ant]]
