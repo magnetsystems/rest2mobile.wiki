@@ -7,7 +7,7 @@
   * [[Get Started (Android)| rest2mobile-start-android]]
   * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
   * [[Building with Eclipse or Ant| r2m-android-library-project]]
-  * [[Generating Code in Android Studio| r2m-generate-code-android]]
+  * [[Generate Code in Android Studio| rest2mobile-generate-code-studio]]
   * [[Generating Code for Eclipse or Ant| r2m-generate-code-eclipse-ant]]
   * [[API documentation| https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html]]
 * JavaScript development
