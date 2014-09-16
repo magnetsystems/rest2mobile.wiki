@@ -12,11 +12,11 @@
 To set up your development environment to use the plugin:
 
 1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-ios/releases to this folder (create it if it's not there):  
-   *~/Library/Application Support/Developer/Shared/Xcode/Plug-ins*
+   <code>~/Library/Application Support/Developer/Shared/Xcode/Plug-ins</code>
 2. Restart Xcode.
-3. Update your podfile build file as described [here](https://github.com/magnetsystems/r2m/wiki/Update-the-Podfile).
+3. Update your podfile build file. See [Update the Podfile](https://github.com/magnetsystems/r2m/wiki/Update-the-Podfile).
 
 ## Run the plugin
 
-After the installation, a Magnet menu appears in the menu bar. To start the plugin, select **Magnet > REST Controller**.
+After the installation, a Magnet menu appears in the menu bar. To start the plugin, select<br> **Magnet > REST Controller**.
 
