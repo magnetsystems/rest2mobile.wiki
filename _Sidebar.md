@@ -2,7 +2,7 @@
 * [[rest2mobile in 1 minute]]
 * iOS development
   * [[Get Started (iOS)| rest2mobile-start-ios]]
-  * [[Generate rest2mobile code| r2m-generate-code-android]]
+  * [[Generate rest2mobile code| rest2mobile-generate-code-ios]]
 * Android development
   * [[Get Started (Android)| rest2mobile-start-android]]
   * [[Using the Android Studio Plugin| r2m-android-studio-plugin]]
