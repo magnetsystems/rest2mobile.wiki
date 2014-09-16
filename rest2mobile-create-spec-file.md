@@ -14,7 +14,7 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
 
 ### Request section
 **Syntax:**<br>
-<pre>+Request<br>
+<pre>+Request
 [GET|POST|PUT|DELETE|HEAD] *protocol*://*domain*/*path*?*queryParameters</pre>
 **Description:**<br>
 (Required). Specifies the REST request URI. The following table describes the URI syntax:<br>
@@ -75,17 +75,23 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
   </tr>
 </tbody>
 </table>
-``
-+Headers
-<key>:<value>
-``
 
-(Optional). Put request headers after the *+Headers*. The header value is ignored and the Header key appears as a method argument.
+### Headers Section
+**Syntax:**<br>
+<pre>+Headers
+*key*:*value*
+*key*:*value*
+...</pre>
+**Description:**<br>
+(Optional). HTTP headers, in the form of a key and a value. During code generation, the value is discarded. The key is added as an input argument to the method.
 
-`+Body`
-`<json, form or text body>`
-
-(Optional). Use *+Body* to indicate the an request example. For JSON, the method takes a bean as argument. For form-param, the method takes the form param(s) as argument(s). Anything else (text, XML, and so on) is exposed as a String argument.
+### Body Section
+**Syntax:**<br>
+<pre>+Body
+*bodyText*</pre>
+**Description:**<br>
+(Optional). Specifies a request or response body. If this section is found after a Response section, the code generator assumes that it contains the expected JSON for the REST request.<br>
+If this section is found between a Request section and Response section, the code generator assumes that it contains information that should be passed as part of a PUT or POST request. If the contents is JSON, the code generator creates a Java bean for the input argument to the generated method. If the contents is a set of form parameters, each parameter becomes an input argument to the generated method. Anything else, such as text or XML is exposed as a String argument.
 
 `+Response`
 
