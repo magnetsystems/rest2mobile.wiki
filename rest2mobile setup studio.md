@@ -1,16 +1,16 @@
 ## Set Up Android Studio
 
-The rest2mobile Android Studio plugin allows you to generate rest2mobile code without exiting or transferring from your Android IDE. To use the plugin, you enter a sample REST request and the JSON you expect to receive. The plugin responds by generating the code you need to send REST requests and retrieve JSON data. The Android Studio Plugin also supports IntelliJ IDEA.
+To set up Android Studio for rest2mobile, download and install the Android studio plugin from Github, and update your app's build file to use the rest2mobile SDK library. These tasks are independent of each other, so you can do them in any order.
 
-To use 
- 
-To set up your Android Studio installation to use the plugin:
+The plugin allows you to generate rest2mobile code without exiting or transferring from your Android IDE. In the plugin user interface, you enter a sample REST request and the JSON you expect to receive. The plugin responds by generating the code you need to send REST requests and retrieve JSON data. The Android Studio Plugin also supports IntelliJ IDEA.
+
+The updates to the build file add rest2mobile repositories and dependencies. 
+
+## Install the Plugin 
+
+**To install the Android Studio plugin:**
 
 1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-android/releases.
-2. Install the plugin. See [Install the plugin in Android Studio] 
-   (https://github.com/magnetsystems/r2m/wiki/Install-the-plugin-in-Android-Studio).
-3. Update the Gradle build file to use the rest2mobile SDK. See [Update the build file (Android)]
-   (https://github.com/magnetsystems/r2m/wiki/Update-the-build-file-%28Android%29).
 
 After the installation, a Magnet menu appears in the menu bar. 
 
