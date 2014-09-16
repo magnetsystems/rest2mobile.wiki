@@ -12,7 +12,7 @@
   * [[API documentation| https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html]]
 * JavaScript
   * [[Get Started (JavaScript)|rest2mobile-start-javascript]]
-  * [Generate Code (Command-Line)| rest2mobile-generate-code-gen]]
+  * [[Generate Code (Command-Line)| rest2mobile-generate-code-gen]]
   * [[JavaScript samples]]
   * [[Build and Unit-Test With Grunt]]
 
