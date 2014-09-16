@@ -12,9 +12,17 @@ The updates to the build file add rest2mobile repositories and dependencies.
 
 1. Download the plugin <code>.zip</code> file from<br>
    <code>https://github.com/magnetsystems/r2m-plugin-android/releases</code>.
-2. 
+2. Run Android Studio.
+3. From the menu bar, select **Android Studio > Preferences**.
+4. Under **IDE Settings**, click **Plugins** and then click **Install plugin from disk**.
+5. Navigate to the folder where you downloaded the plugin and double-click the <code>.zip</code> file. **Magnet
+ rest2mobile** appears in the list of plugins. Click **OK**.
+6. Restart Android Studio.
 
-After the installation, a Magnet menu appears in the menu bar. 
+To confirm that the plugin is installed, look for a new **Magnet** item in the menu bar. When you click on this, the **REST Controller** menu item appears.
+
+## Update the Build File
+
 
 **Next:** [[Generate Code in Android Studio| rest2mobile-generate-code-studio ]]
 
