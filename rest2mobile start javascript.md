@@ -55,3 +55,9 @@ Once you have the SDK and <code>r2m</code> installed, set up your app to use the
 
 **For a Node.js app:**
 
+1. Open a terminal, then from the command line, navigate to the root directory of your <code>node.js</code>
+project. 
+2. Copy <code>magnet-sdk.js</code> into a directory in your project, such as <code>lib/</code>
+3. In your app logic, add the following line:
+<pre>
+var MagnetJS = require('./lib/magnet-sdk');</pre>
