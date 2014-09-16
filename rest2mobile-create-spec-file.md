@@ -10,7 +10,7 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
 ### Name section
 **Syntax:** <code>+Name *methodName*</code><br>
 **Description:**<br>
-**Required**. Specifies a name to assign to the method that <code>r2m</code> generates for the REST request. <code>r2m</code> generates a class definition for each specification file. You should specify a separate method name for each REST URL you have in the file. The name must conform to the requirements of the target platform. For example, if you're generating code to use with Android, the method name must be a valid Java name.
+**Required**. Specifies a name to assign to the method that <code>r2m</code> generates for the REST request. <code>r2m</code> generates a class definition for each specification file. You should specify a separate method name for each REST URL you have in the file. The name must conform to the requirements of the target platform. For example, if you're generating code to use with Android, the method name must be a valid Java name.<br>
 **Example:**<br>
 <pre>
 +Name getDistance</pre>
