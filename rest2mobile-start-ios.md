@@ -1,4 +1,4 @@
-## Getting Started with rest2mobile for iOS
+## Getting Started (iOS)
 
 ### System Requirements
 
