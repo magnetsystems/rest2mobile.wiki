@@ -8,16 +8,16 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
 ## File Syntax
 
 ### Name section
-**Syntax:** <code>+Name *methodName*</code>
+**Syntax:** <code>+Name *methodName*</code><br>
 **Description:**<br>
-(Required). Specifies a name to assign to the method that <code>r2m</code> generates for the REST request. <code>r2m</code> generates a class definition for each specification file. You should specify a separate method name for each REST URL you have in the file. The name must conform to the requirements of the target platform. For example, if you're generating code to use with Android, the method name must be a valid Java name.
+**Required**. Specifies a name to assign to the method that <code>r2m</code> generates for the REST request. <code>r2m</code> generates a class definition for each specification file. You should specify a separate method name for each REST URL you have in the file. The name must conform to the requirements of the target platform. For example, if you're generating code to use with Android, the method name must be a valid Java name.
 
 ### Request section
 **Syntax:**<br>
 <pre>+Request
 [GET|POST|PUT|DELETE|HEAD] *protocol*://*domain*/*path*?*queryParameters</pre>
 **Description:**<br>
-(Required). Specifies the REST request URI. The following table describes the URI syntax:<br>
+**Required**. Specifies the REST request URI. The following table describes the URI syntax:<br>
 <table>
 <thead>
   <tr>
@@ -83,21 +83,18 @@ The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus
 *key*:*value*
 ...</pre>
 **Description:**<br>
-(Optional). HTTP headers, in the form of a key and a value. During code generation, the value is discarded. The key is added as an input argument to the method.
+Optional. HTTP headers, in the form of a key and a value. During code generation, the value is discarded. The key is added as an input argument to the method.
 
 ### Body Section
 **Syntax:**<br>
 <pre>+Body
 *bodyText*</pre>
 **Description:**<br>
-(Optional). Specifies a request or response body. If this section is found after a Response section, the code generator assumes that it contains the expected JSON for the REST request.<br>
-If this section is found between a Request section and Response section, the code generator assumes that it contains information that should be passed as part of a PUT or POST request. If the contents is JSON, the code generator creates a Java bean for the input argument to the generated method. If the contents is a set of form parameters, each parameter becomes an input argument to the generated method. Anything else, such as text or XML is exposed as a String argument.
+Optional. Specifies a request or response body. If this section is found after a Response section, the code generator assumes that it contains the expected JSON for the REST request.<br>
+If this section is found between a Request section and Response section, the code generator assumes that it contains information that should be passed as part of a PUT or POST request. If the contents is JSON, the type of the input argument for the generated method is a Java bean. If the contents is a set of form parameters, the generated method has one input argument for each form parameter. For anything else, such as plain text or XML, the type of the input argument is String.
 
-`+Response`
-
-(Required). Use *+Response* to indicate that what follows describes the example response. Optionally, you can append the status code to the *+Response* line.
-
-`+Body`
-`<json or text body>`
-
-(Optional). Use *+Body* to indicate response body . For JSON, the method response is a bean. The method returns a String for anything else.
+### Response Section
+**Syntax:**<br>
+<code>+Response [*responseCode*]</code>
+**Description:**<br>
+**Required**. Indicates that the next Body section contains the expected JSON response for the REST request specified in the previous Request section. *responseCode* is an optional parameter to <code>+Response</code> that specifies the expected HTTP response code.
