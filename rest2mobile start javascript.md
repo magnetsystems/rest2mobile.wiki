@@ -45,6 +45,7 @@ To set up your development environment, start by installing <code>r2m</code> and
 Once you have the SDK and <code>r2m</code> installed, set up your app to use the SDK.
 
 **For a PhoneGap or web app:**
+
 1. Edit the HTML file containing your app.
 2. Add the following line to the ````<head>```` element:
 ````
