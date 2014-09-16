@@ -88,9 +88,10 @@ http://maps.googleapis.com/maps/api/distancematrix/json?origins=Palo+Alto+CA&des
 *key*:*value*
 ...</pre>
 **Description:**<br>
-Optional. HTTP headers, in the form of a key and a value. During code generation, the value is discarded. The key is added as an input argument to the method.
+Optional. HTTP headers, in the form of a key and a value. During code generation, the value is discarded. The key is added as an input argument to the method.<br>
 **Example:**<br>
-
+<pre>+Headers
+X-Mashape-Authorization: ABCDEFSFNsyxxpwOkUiQtkLjsEBKv</pre>
 ### Body Section
 **Syntax:**<br>
 <pre>+Body
