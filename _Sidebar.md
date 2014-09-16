@@ -14,7 +14,7 @@
   * [[Get Started (JavaScript)|rest2mobile-start-javascript]]
   * [[Generate Code (Command-Line)| rest2mobile-generate-code-gen]]
   * [[JavaScript samples]]
-  * [[Build and Unit Test JavaScript Using Grunt|rest2mobile-build-test-js-grunt]]
+  * [[Build and Unit Test JavaScript Code Using Grunt|rest2mobile-build-test-js-grunt]]
 
 
 <!---
