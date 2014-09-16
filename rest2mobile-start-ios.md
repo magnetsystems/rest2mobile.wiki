@@ -11,7 +11,7 @@
 
 To set up your development environment to use the plugin:
 
-1. Download the plugin from https://github.com/magnetsystems/r2m-plugin-ios/releases to this folder (create it if it's not there):  
+1. Download the plugin from<br> https://github.com/magnetsystems/r2m-plugin-ios/releases to this folder (create it if it's not there):  
    <code>~/Library/Application Support/Developer/Shared/Xcode/Plug-ins</code>
 2. Restart Xcode.
 3. Update your podfile build file. See [Update the Podfile](https://github.com/magnetsystems/r2m/wiki/Update-the-Podfile).
