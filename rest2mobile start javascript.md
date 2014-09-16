@@ -1,7 +1,7 @@
 ## Get Started (JavaScript)
 This topic describes how to set up a JavaScript development environment to use rest2mobile. Magnet supports JavaScript as a way of providing rest2mobile for mobile platforms other than Android and iOS, by allowing you to use rest2mobile in a mobile web app. 
 
-To access the features of rest2mobile, you need to install the rest2mobile SDK and the command-line tool <code>r2m</code>.
+To access the features of rest2mobile, you need to install the rest2mobile SDK and the <code>r2m</code> command-line tool.
 
 ### SDK and r2m Prerequisites
 
