@@ -27,8 +27,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
 <table>
 <thead>
   <tr>
-    <th style="width:30%;">Argument</th>
-    <th style="width:70%;">Description</th>
+    <th style="width:40%;">Argument</th>
+    <th style="width:60%;">Description</th>
   </tr>
 </thead>
 <tbody>
@@ -38,7 +38,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
       <code>--examples *file*</code>
     </td>
     <td>
-      **File mode**. Generate code from a REST by example specification (See 
+      <b>File mode</b>. Generate code from a REST by example specification (See 
       [[Create a REST by Example File| rest2mobile-create-spec-file]]). The *file* argument can be a URL, a 
       file name, or a directory that contains multiple REST by example files. If <code>gen</code> finds more than
       one file in *file*, it displays a numbered list of the files and asks you to choose one.
@@ -49,7 +49,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
       <code>-i</code><br>
       <code>--interactive</code>
     </td>
-    <td>**Interactive mode**. Generate code from information that you provide interactively to <code>gen</code>.</td>
+    <td><b>Interactive mode</b>. Generate code from information that you provide interactively to <code>gen</code>.</td>
   </tr>
   <tr>
     <td>
@@ -57,7 +57,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
       <code>--list [*num*]</code>  
     </td>
     <td>
-      **Examples mode**. Generate code from one of the the REST by example specification files provided by 
+      <b>Examples mode</b>. Generate code from one of the the REST by example specification files provided by 
       Magnet. <code>gen</code> displays a numbered list of REST by example files, and you enter the number of the 
       file you want to use. If you already know the number, you can enter <code>gen -l *num*</code> to specify it.
     </td>
@@ -68,7 +68,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
       <code>--download [*file*]</code>  
     </td>
     <td>
-      **Download mode.** Download a REST by example specification file from the Magnet git repository and 
+      <b>Download mode.</b> Download a REST by example specification file from the Magnet git repository and 
       generate code from it. The file is saved to the current directory.</td>
   </tr>
   <tr>
