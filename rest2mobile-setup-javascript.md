@@ -5,10 +5,9 @@ Once you have the rest2mobile SDK and <code>r2m</code> installed, set up your ap
 
 1. Copy <code>magnet-sdk.js</code> into a directory in the project for your app, such as <code>js/</code>
 2. Edit the HTML file containing your app.
-3. Add the following line to the ````<head>```` element:
-````
-<script type="text/JavaScript" src="js/magnet-sdk.js"></script>
-````
+3. Add the following line to the <code>&lt;head&gt;</code> element:
+<pre>
+&lt;script type="text/JavaScript" src="js/magnet-sdk.js"&gt;&lt;/script&gt;</pre>
 4. Save the file.
 
 ### Set Up Node.js Apps
