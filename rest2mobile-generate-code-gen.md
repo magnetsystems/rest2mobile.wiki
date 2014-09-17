@@ -115,7 +115,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>ios |<br>android |<br> javascript</code>
+      <code>ios|<br>android|<br>javascript</code>
     <td>
       The platform for which <code>gen</code> should generate code. By default, <code>gen</code> generates code
       for all three platforms at the same time. Separate multiple platforms with spaces.
