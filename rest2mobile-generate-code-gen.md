@@ -34,14 +34,14 @@ gen -e --examples| -i --interactive| -l --list| -d --download
 <tbody>
   <tr>
     <td>
-      <code>-e *filespec*</code><br>
-      <code>--examples *filespec*</code>
+      <code>-e *file*</code><br>
+      <code>--examples *file*</code>
     </td>
     <td>
-      **File mode**. Generate code from a REST by example specification (See [[Create a REST by Example File| 
-      rest2mobile-create-spec-file]]). The *filespec* argument can be a URL, a file name, or a directory that
-      contains multiple REST by example files. If <code>gen</code> finds more than one file in *filespec*, it
-      displays a numbered list of the files and asks you to choose one.
+      **File mode**. Generate code from a REST by example specification (See 
+      [[Create a REST by Example File| rest2mobile-create-spec-file]]). The *file* argument can be a URL, a 
+      file name, or a directory that contains multiple REST by example files. If <code>gen</code> finds more than
+      one file in *file*, it displays a numbered list of the files and asks you to choose one.
     </td>
   </tr>
   <tr>
@@ -56,12 +56,16 @@ gen -e --examples| -i --interactive| -l --list| -d --download
       <code>-l [*num*]</code>
       <code>--list [*num*]</code>  
     </td>
-    <td>**Examples mode**. Generate code from one of the the REST by example specification files provided by Magnet. <code>gen</code> displays a numbered list of REST by example files, and you enter the number of the file you want to use. If you already know the number, you can enter <code>gen -l *num*</code> to specify it.</td>
+    <td>
+      **Examples mode**. Generate code from one of the the REST by example specification files provided by 
+      Magnet. <code>gen</code> displays a numbered list of REST by example files, and you enter the number of the 
+      file you want to use. If you already know the number, you can enter <code>gen -l *num*</code> to specify it.
+    </td>
   </tr>
   <tr>
     <td>
-      <code>-d *filename*</code>
-      <code>--download [*filename*]</code>  
+      <code>-d *file*</code>
+      <code>--download [*file*]</code>  
     </td>
     <td>
       **Download mode.** Download a REST by example specification file from the Magnet git repository and 
@@ -69,14 +73,14 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-c *ClassName*</code><br>
-      <code>--class *ClassName*</code></td>
+      <code>-c *class*</code><br>
+      <code>--class *class*</code></td>
     <td>The name of the class that <code>gen</code> generates for the REST request(s).</td>
   </tr>
   <tr>
     <td>
-      <code>-n *prefix*</code><br>
-      <code>--namespace *prefix*</code></td>
+      <code>-n *pref*</code><br>
+      <code>--namespace *pref*</code></td>
     <td>
       **iOS and JavaScript only.** The prefix string that <code>gen</code> should prepend to
       the class(es) it creates.
@@ -84,8 +88,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-p *package_name*</code><br>
-      <code>--package *package_name*</code></td>
+      <code>-p *name*</code><br>
+      <code>--package *name*</code></td>
     <td>
       **Android only.** The Java package name for the class that <code>gen</code> generates. The default is
       <code>com.magnet</code>.
@@ -93,8 +97,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-o *directory*</code><br>
-      <code>--output *directory*</code></td>
+      <code>-o *dir*</code><br>
+      <code>--output *dir*</code></td>
     <td>
       The directory where <code>gen</code> saves the generated code. The default is 
       <code>*current_directory*/mobile</code>.
@@ -110,7 +114,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>ios | android | javascript</code><br>
+      <code>ios |<br> android |<br> javascript</code><br>
     <td>
       The platform for which <code>gen</code> should generate code. By default, <code>gen</code> generates code
       for all three platforms at the same time. Separate multiple platforms with spaces.
