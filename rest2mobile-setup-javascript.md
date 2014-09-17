@@ -1,17 +1,17 @@
-### Set Up Apps
-Once you have the SDK and <code>r2m</code> installed, set up your app to use the SDK.
+## Set Up JavaScript Apps
+Once you have the rest2mobile SDK and <code>r2m</code> installed, set up your apps to use the SDK.
 
-**For a PhoneGap or web app:**
+### Set Up PhoneGap or Web Apps
 
 1. Copy <code>magnet-sdk.js</code> into a directory in the project for your app, such as <code>js/</code>
-1. Edit the HTML file containing your app.
-2. Add the following line to the ````<head>```` element:
+2. Edit the HTML file containing your app.
+3. Add the following line to the ````<head>```` element:
 ````
 <script type="text/JavaScript" src="js/magnet-sdk.js"></script>
 ````
 3. Save the file.
 
-**For a Node.js app:**
+### Set Up Node.js Apps
 
 1. Open a terminal, then from the command line, navigate to the root directory of your <code>node.js</code>
 project. 
