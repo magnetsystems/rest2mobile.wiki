@@ -27,8 +27,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
 <table>
 <thead>
   <tr>
-    <th>Argument</th>
-    <th>Description</th>
+    <th style="width:30%;">Argument</th>
+    <th style="width:70%;">Description</th>
   </tr>
 </thead>
 <tbody>
