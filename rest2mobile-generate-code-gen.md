@@ -53,7 +53,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-l &lbrack;<i>num</i>\]&rbrack;</code>
+      <code>-l <i>num</i></code>
       <code>--list &lbrack;<i>num</i>&rbrack;/code>  
     </td>
     <td>
