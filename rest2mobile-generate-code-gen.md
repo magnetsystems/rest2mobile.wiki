@@ -53,7 +53,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-l [<i>num</i>]</code>
+      <code>-l [<i>num</i>]</code><br>
       <code>--list [<i>num</i>]</code>  
     </td>
     <td>
@@ -65,7 +65,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-d <i>file</i><br></code>
+      <code>-d <i>file</i></code><br>
       <code>--download <i>file</i></code>  
     </td>
     <td>
@@ -115,7 +115,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>ios | android | javascript</code>
+      <code>ios |<br>android |<br> javascript</code>
     <td>
       The platform for which <code>gen</code> should generate code. By default, <code>gen</code> generates code
       for all three platforms at the same time. Separate multiple platforms with spaces.
