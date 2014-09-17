@@ -27,21 +27,21 @@ gen -e --examples| -i --interactive| -l --list| -d --download
 <table>
 <thead>
   <tr>
-    <th style="width:40%;">Argument</th>
-    <th style="width:60%;">Description</th>
+    <th>Argument</th>
+    <th>Description</th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td>
-      <code>-e *file*</code><br>
-      <code>--examples *file*</code>
+      <code>-e <i>file</i></code><br>
+      <code>--examples <i>file</i></code>
     </td>
     <td>
       <b>File mode</b>. Generate code from a REST by example specification (See 
-      [[Create a REST by Example File| rest2mobile-create-spec-file]]). The *file* argument can be a URL, a 
+      [[Create a REST by Example File| rest2mobile-create-spec-file]]). The <i>file</i> argument can be a URL, a 
       file name, or a directory that contains multiple REST by example files. If <code>gen</code> finds more than
-      one file in *file*, it displays a numbered list of the files and asks you to choose one.
+      one file in <i>file</i>, it displays a numbered list of the files and asks you to choose one.
     </td>
   </tr>
   <tr>
@@ -53,19 +53,20 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-l [*num*]</code>
-      <code>--list [*num*]</code>  
+      <code>-l [<i>num</i>]</code>
+      <code>--list [<i>num</i>]</code>  
     </td>
     <td>
       <b>Examples mode</b>. Generate code from one of the the REST by example specification files provided by 
       Magnet. <code>gen</code> displays a numbered list of REST by example files, and you enter the number of the 
-      file you want to use. If you already know the number, you can enter <code>gen -l *num*</code> to specify it.
+      file you want to use. If you already know the number, you can enter <code>gen -l <i>num</i></code> to 
+      specify it.
     </td>
   </tr>
   <tr>
     <td>
-      <code>-d *file*</code>
-      <code>--download [*file*]</code>  
+      <code>-d <i>file</i></code>
+      <code>--download [<i>file</i>]</code>  
     </td>
     <td>
       <b>Download mode.</b> Download a REST by example specification file from the Magnet git repository and 
@@ -73,35 +74,35 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-c *class*</code><br>
-      <code>--class *class*</code></td>
+      <code>-c <i>class</i></code><br>
+      <code>--class <i>class</i></code></td>
     <td>The name of the class that <code>gen</code> generates for the REST request(s).</td>
   </tr>
   <tr>
     <td>
-      <code>-n *pref*</code><br>
-      <code>--namespace *pref*</code></td>
+      <code>-n <i>pref</i></code><br>
+      <code>--namespace <i>pref</i></code></td>
     <td>
-      **iOS and JavaScript only.** The prefix string that <code>gen</code> should prepend to
+      <b>iOS and JavaScript only.</b> The prefix string that <code>gen</code> should prepend to
       the class(es) it creates.
     </td>
   </tr>
   <tr>
     <td>
-      <code>-p *name*</code><br>
-      <code>--package *name*</code></td>
+      <code>-p <i>name</i></code><br>
+      <code>--package <i>name</i></code></td>
     <td>
-      **Android only.** The Java package name for the class that <code>gen</code> generates. The default is
+      <b>Android only.</b> The Java package name for the class that <code>gen</code> generates. The default is
       <code>com.magnet</code>.
     </td>
   </tr>
   <tr>
     <td>
-      <code>-o *dir*</code><br>
-      <code>--output *dir*</code></td>
+      <code>-o <i>dir</i></code><br>
+      <code>--output <i>dir</i></code></td>
     <td>
       The directory where <code>gen</code> saves the generated code. The default is 
-      <code>*current_directory*/mobile</code>.
+      <code><i>current_directory</i>/mobile</code>.
     </td>
   </tr>
   <tr>
@@ -122,65 +123,3 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
 </tbody>
 </table>
-**\<platform>**
-
-Where <platform> is the mobile platform for which to generate assets. If you do not specify the platform, the command generates code for all platforms. Valid values are **ios**, **android**, and **js**.
-
-To specify multiple platforms, enter the platforms separated by spaces: **ios android js**.
- 
-#### Options
- 
-**-i | --interactive**
-
-Run the gen command in interactive mode. This means that the gen command prompts you for the necessary arguments and the REST specification. For example:
- 
- 	gen -i
- 
-**-l | --list**
-
-Show a list of available sample REST specifications to try out:
- 
- 	gen -l
- 
-**-d | --download \<file>**
-
-Use an existing REST specification from the Magnet git repository. The specification is downloaded locally.
- 
- 	gen -d google-distance.txt
- 
-**-e | --examples \<location>**
-
-The location of the REST specification. It can be a URL, file, or directory containing multiple specifications. This option is mandatory unless you run **gen -i** or **gen -l**. For example:
- 
- 	gen -e c:\users\maria\r2m\google-distance.txt
- 
- **-c | --class \<name>**
-
-The name of the class to generate. The default is''RestController''. For example:
- 
- 	gen -e c:\users\maria\r2m\google-distance.txt -c GoogleDistance
- 
- **-n | --namespace \<prefix>**
-
-The namespace prefix to add to every generated classes (JS and iOS only). For example:
- 
- 	gen -e c:\users\maria\r2m\google-distance.txt -n GG
- 
- **-p | --package \<package>**
-
-For Android only: specify the package name for the generated Android classes. The default is ''com.magnet''. For example:
- 
- 	gen -e c:\users\maria\r2m\google-distance.txt -p com.myapp
- 
-**-o | --out \<directory>**
-
-The output directory where the generated assets are saved. The default output directory is *mobile*. For example:
- 
- 	gen -e c:\users\maria\r2m\google-distance.txt -o c:\users\maria\r2m\output
- 
-**-f | --force**
-
-Use the -f option to delete the existing output directory (with previously generated code) before the new code is generated in the directory. For example: 
- 
- 	gen -e c:\users\maria\r2m\google-distance.txt -f
- 
