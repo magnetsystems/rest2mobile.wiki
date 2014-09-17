@@ -24,6 +24,6 @@
 <pre>
     platform :ios, '7.0'
     pod 'MagnetMobileServer', :git => 'https://github.com/magnetsystems/r2m-sdk-ios.git'</pre>
- 3. Open a terminal. Navigate to your project directory, then enter the following command:
+3. Open a terminal. Navigate to your project directory, then enter the following command:
 <pre> 
     $ pod install</pre>
