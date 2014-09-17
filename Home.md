@@ -12,16 +12,13 @@ Magnet rest2mobile generates native code for mobile apps from REST-JSON APIs. It
 
 In your mobile app code, you call the generated methods with type-safe entities and will receive a response object.
 
-### rest2mobile Plugins
-rest2mobile provides plugins for Android Studio/IntelliJ IDEA and Xcode. For information about the plugins, go to:
-* [rest2mobile plugin for Android Studio/IntelliJ IDEA][r2m-plugin-android]
-* [rest2mobile plugin for Xcode][r2m-plugin-ios]
+### Get Started
 
-### rest2mobile Android Support for Eclipse and Ant
-rest2mobile also supports Android development with the Eclipse IDE and with the Ant build tool. 
+rest2mobile provides code generation plugins for Android Studio/IntelliJ IDEA and Xcode. For JavaScript and other development environments, rest2mobile provides a command-line tool that generates code. 
 
-### rest2mobile for JavaScript
-rest2mobile supports JavaScript for mobile web apps with the <code>r2m</code> command-line tool. 
+To install the plugin for Android Studio/IntelliJ IDEA, see [[junk]]
+To install the plugin for Xcode, see [[junk]]
+To install the command-line tool for JavaScript and other environments, see [[junk]]
 
 [website]: http://developer.magnet.com
 [techdoc]: https://github.com/magnetsystems/rest2mobile/wiki
