@@ -1,7 +1,25 @@
 ## Generate Code (Command-Line)
-To generate REST code, use the gen command. The syntax for the gen command is:
 
-`gen -e | -i | -l | -d [-c <class>] [-p <package>] [-n <namespace>] [-o <dir>] [-f] [ios | js | android]`
+<code>r2m</code> is a command-line interface to the rest2mobile code generator. When you run <code>r2m</code>, you enter a simple command shell. At the command line for this shell, you can enter commands for controlling <code>r2m</code> and generating code. 
+
+### General features of <code>r2m</code>
+
+* <code>?</code> displays help 
+* **Tab** does completion
+* **<CTRL>+D** aborts a command
+* <code>exit</code> exits <code>r2m</code>
+
+### The <code>gen</code> command
+
+The most important <code>r2m</code> command is <code>gen</code>, which generates rest2mobile code from a sample REST request URL and the expected JSON for that request. You have several options for specifying the URL and JSON:
+
+* **REST by example specification file.** Run <code>gen</code> with the <code>-e *filename*</code> option to use a REST by example specification file containing the URL and JSON. See [[Create a REST by Example File| rest2mobile-create-spec-file]].
+* **Magnet examples.** Run <code>gen -l</code> to display a list of REST by example files developed by Magnet for some common REST-based web services<code>r2m</code>.
+* **Interactive specification:** When you run <code>gen -i</code>, <code>r2m</code> prompts you for the REST, JSON, and other information it needs to generate the code.
+
+### <code>gen</code> full syntax 
+<pre>
+gen -e | -i | -l | -d [-c *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] [ios | js | android]</pre>
 
 The gen command generates native Android, iOS, and JavaScript code for your mobile app to interface with REST APIs. First create a REST specification by example; then pass the specification to the get command with the -e option (or run **gen -i** to have r2m prompt you for the specification). The get command uses the specification to build the code for you. 
 
