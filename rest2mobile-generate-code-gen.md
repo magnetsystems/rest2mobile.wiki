@@ -53,8 +53,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-l <i>num</i></code>
-      <code>--list &lbrack;<i>num</i>&rbrack;/code>  
+      <code>-l [<i>num</i>]</code>
+      <code>--list [<i>num</i>]</code>  
     </td>
     <td>
       <b>Examples mode</b>. Generate code from one of the the REST by example specification files provided by 
@@ -115,7 +115,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>ios &verbar;<br> android &verbar;<br> javascript</code><br>
+      <code>ios | android | javascript</code>
     <td>
       The platform for which <code>gen</code> should generate code. By default, <code>gen</code> generates code
       for all three platforms at the same time. Separate multiple platforms with spaces.
