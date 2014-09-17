@@ -1,10 +1,14 @@
 ## Set Up Android Studio
 
-To set up Android Studio for rest2mobile, download and install the Android studio plugin from Github, and update your app's build file to use the rest2mobile SDK library. These tasks are independent of each other, so you can do them in any order. Once you've performed these tasks, rebuild your app.
+To set up Android Studio for rest2mobile, get the Android studio plugin and update your app's build file to use the rest2mobile SDK library. These tasks are independent of each other, so you can do them in any order. Once you've performed these tasks, rebuild your app.
 
-The plugin allows you to generate rest2mobile code without exiting or transferring from your Android IDE. In the plugin user interface, you enter a sample REST request and the JSON you expect to receive. The plugin responds by generating the code you need to send REST requests and retrieve JSON data. The Android Studio Plugin also supports IntelliJ IDEA.
+The Android Studio Plugin also supports IntelliJ IDEA.
 
-The updates to the build file add rest2mobile repositories and dependencies. 
+### Prerequisites
+
+* Java JDK 1.6 or later
+* Android Studio or IntelliJ IDEA
+* Android minSDKVersion value of 16 or later
 
 ### Install the Plugin 
 
