@@ -1,24 +1,25 @@
-## Get Started (JavaScript)
-This topic describes how to set up a JavaScript development environment to use rest2mobile. Magnet supports JavaScript as a way of providing rest2mobile for mobile platforms other than Android and iOS, by allowing you to use rest2mobile in a mobile web app. 
+## Get Started (Command-Line)
+Besides plugins for Android Studio, IntelliJ IDEA, and Xcode, rest2mobile provides a command-line tool called <code>r2m</code>. This tool is primarily for JavaScript developers; Magnet supports JavaScript as a way of providing rest2mobile for mobile platforms other than Android and iOS, by allowing you to use rest2mobile in a mobile web app. 
 
-To access the features of rest2mobile, you need to install the rest2mobile SDK and the <code>r2m</code> command-line tool. Once you have these components installed, you can generate JavaScript code based on example REST URLs and JSON responses, and then call this code from your JavaScript apps.
+The command-line tool generates Android or iOS code for developers who are using environments not supported by the plugins.
 
-### SDK and r2m Prerequisites
+To use <code>r2m</code>, you need to download the rest2mobile SDK and the tool.
 
-To use rest2mobile and the <code>r2m</code> tool, your development environment must have Java JDK 6 or later.
+### Prerequisites
+<code>r2m</code> runs on the following platforms:
 
-## Supported OS
-You can develop JavaScript apps with rest2mobile on the following platforms:
 * Windows® 7 or later
 * Mac® OS X® 10.08 or later
-* Linux® Ubuntu® 12 or later
+* Linux® Ubuntu® 12
+ 
+In addition to the prerequisites for each mobile platform, <code>r2m</code> itself requires Java JDK 6 or later.
 
-## Set Up
+### Set Up
 
 ### Install r2m and the rest2mobile SDK
 To set up your development environment, start by installing <code>r2m</code> and the rest2mobile SDK library.
 
-**For Mac OS X or Linux**
+**For a Mac OS X or Linux workstation**
 
 1. To download <code>r2m</code>, open a terminal and enter the following command:<br>
 brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew/r2m.rb</pre>
@@ -28,7 +29,7 @@ brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew
   2. To obtain the entire SDK, clone the entire repository to your local workstation (**Hint:** Click on the clipboard under the **clone URL** box in the center right of the screen to copy the clone URL to your clipboard). To obtain just the SDK JavaScript file, open the **src* folder in the code view and then download 
 <code>magnet-sdk.js</code>.
 
-**For Windows**
+**For a Windows workstation**
 
 1. Download the latest release of the <code>r2m</code> zip file from<br>
 <code>https://github.com/magnetsystems/r2m-cli/releases</code>. 
