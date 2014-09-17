@@ -4,10 +4,10 @@
 
 ### General features of <code>r2m</code>
 
-* <code>?</code> displays help 
+* **?** displays help 
 * **Tab** does completion
 * **<CTRL>+D** aborts a command
-* <code>exit</code> exits <code>r2m</code>
+* **exit** exits <code>r2m</code>
 
 ### The <code>gen</code> command
 
@@ -19,7 +19,8 @@ The most important <code>r2m</code> command is <code>gen</code>, which generates
 
 ### <code>gen</code> full syntax 
 <pre>
-gen -e | -i | -l | -d [-c *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] [ios | js | android]</pre>
+gen -e | -i | -l | -d 
+[-c *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] [ios | js | android]</pre>
 
 The gen command generates native Android, iOS, and JavaScript code for your mobile app to interface with REST APIs. First create a REST specification by example; then pass the specification to the get command with the -e option (or run **gen -i** to have r2m prompt you for the specification). The get command uses the specification to build the code for you. 
 
