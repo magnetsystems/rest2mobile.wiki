@@ -9,8 +9,8 @@
   * [[Generate Code in Android Studio| rest2mobile-generate-code-studio]]
   * [[Generate Code for Eclipse or Ant| rest2mobile-generate-code-eclipse-ant]]
   * [[API documentation| https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html]]
-* JavaScript
-  * [[Get Started (JavaScript)|rest2mobile-start-javascript]]
+* JavaScript and Other Environments
+  * [[Get Started (Command-Line)|rest2mobile-start-javascript]]
   * [[Create a REST by Example File| rest2mobile-create-spec-file ]]
   * [[Generate Code (Command-Line)| rest2mobile-generate-code-gen]]
   * [[JavaScript samples]]
