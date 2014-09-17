@@ -21,7 +21,7 @@ To set up your development environment, start by installing <code>r2m</code> and
 
 **For a Mac OS X or Linux workstation**
 
-1. To download <code>r2m</code>, open a terminal and enter the following command:<br>
+1. To get <code>r2m</code>, open a terminal and enter the following command:<br>
 brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew/r2m.rb</pre>
 (To obtain <code>brew</code>, go to <code>http://brew.sh/</code>).
 2. Download the rest2mobile library:
@@ -39,27 +39,3 @@ brew install https://raw.githubusercontent.com/magnetsystems/r2m-cli/master/brew
   2. To obtain the SDK JavaScript file, open the **src** folder in the code view and then download
 <code>magnet-sdk.js</code>. If you have Git available on your workstation, you can also download the entire SDK
 by cloning the entire repository to your local workstation (**Hint:** Click on the clipboard under the **clone URL** box in the center right of the screen to copy the clone URL to your clipboard).
-
-To set up your development environment, start by installing <code>r2m</code> and the rest2mobile SDK library.
-   
-### Set Up Apps
-Once you have the SDK and <code>r2m</code> installed, set up your app to use the SDK.
-
-**For a PhoneGap or web app:**
-
-1. Copy <code>magnet-sdk.js</code> into a directory in the project for your app, such as <code>js/</code>
-1. Edit the HTML file containing your app.
-2. Add the following line to the ````<head>```` element:
-````
-<script type="text/JavaScript" src="js/magnet-sdk.js"></script>
-````
-3. Save the file.
-
-**For a Node.js app:**
-
-1. Open a terminal, then from the command line, navigate to the root directory of your <code>node.js</code>
-project. 
-2. Copy <code>magnet-sdk.js</code> into a directory in your project, such as <code>lib/</code>
-3. In your app logic, add the following line:
-<pre>
-var MagnetJS = require('./lib/magnet-sdk');</pre>
