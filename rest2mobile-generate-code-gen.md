@@ -53,8 +53,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-l [<i>num</i>]<br></code>
-      <code>--list [<i>num</i>]</code>  
+      <code>-l \[<i>num</i>\]<br></code>
+      <code>--list \[<i>num</i>\]</code>  
     </td>
     <td>
       <b>Examples mode</b>. Generate code from one of the the REST by example specification files provided by 
