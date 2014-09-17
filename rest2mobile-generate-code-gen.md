@@ -53,7 +53,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-l [<i>num</i>]</code>
+      <code>-l [<i>num</i>]<br></code>
       <code>--list [<i>num</i>]</code>  
     </td>
     <td>
@@ -65,7 +65,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-d <i>file</i></code>
+      <code>-d <i>file</i><br></code>
       <code>--download [<i>file</i>]</code>  
     </td>
     <td>
