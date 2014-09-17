@@ -53,8 +53,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>-l \[<i>num</i>\]<br></code>
-      <code>--list \[<i>num</i>\]</code>  
+      <code>-l &lbrack;<i>num</i>\]&rbrack;</code>
+      <code>--list &lbrack;<i>num</i>&rbrack;/code>  
     </td>
     <td>
       <b>Examples mode</b>. Generate code from one of the the REST by example specification files provided by 
@@ -66,7 +66,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   <tr>
     <td>
       <code>-d <i>file</i><br></code>
-      <code>--download [<i>file</i>]</code>  
+      <code>--download <i>file</i></code>  
     </td>
     <td>
       <b>Download mode.</b> Download a REST by example specification file from the Magnet git repository and 
@@ -115,7 +115,7 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
-      <code>ios |<br> android |<br> javascript</code><br>
+      <code>ios &verbar;<br> android &verbar;<br> javascript</code><br>
     <td>
       The platform for which <code>gen</code> should generate code. By default, <code>gen</code> generates code
       for all three platforms at the same time. Separate multiple platforms with spaces.
