@@ -3,7 +3,7 @@
 * iOS/Xcode
   * [[Get Started (iOS)| rest2mobile-start-ios]]
   * [[Generate Code in XCode| rest2mobile-generate-code-xcode]]
-* Android/Android Studio & IntelliJ IDEA
+* Android/Android Studio & IntelliJ
   * [[Set Up Android Studio| rest2mobile-setup-studio]]
   * [[Generate Code in Android Studio| rest2mobile-generate-code-studio]]
   * [[API documentation| https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html]]
