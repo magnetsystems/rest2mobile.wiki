@@ -16,9 +16,12 @@ In your mobile app code, you call the generated methods with type-safe entities 
 
 rest2mobile provides code generation plugins for Android Studio/IntelliJ IDEA and Xcode. For JavaScript and other development environments, rest2mobile provides a command-line tool that generates code. 
 
-* To install the plugin for Android Studio/IntelliJ IDEA, see [[junk]]
-* To install the plugin for Xcode, see [[junk]]
-* To install the command-line tool for JavaScript and other environments, see [[junk]]
+* Install the plugin for Android Studio/IntelliJ IDEA from the [Android Studio plugin]
+  (https://github.com/magnetsystems/r2m-plugin-android) repository.
+* Install the plugin for Xcode from the [Xcode plugin](https://github.com/magnetsystems/r2m-plugin-ios) 
+  repository.
+* Install the command-line tool for JavaScript and other environments from the [<code>r2m</code>] 
+  (https://github.com/magnetsystems/r2m-cli) repository.
 
 [website]: http://developer.magnet.com
 [techdoc]: https://github.com/magnetsystems/rest2mobile/wiki
