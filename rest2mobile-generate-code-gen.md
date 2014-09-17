@@ -15,10 +15,10 @@ The most important <code>r2m</code> command is <code>gen</code>, which generates
 
 * **REST by example specification file.** Run <code>gen</code> with the <code>-e *filename*</code> option to use a REST by example specification file containing the URL and JSON. See [[Create a REST by Example File| rest2mobile-create-spec-file]].
 * **Interactive specification:** When you run <code>gen -i</code>, <code>r2m</code> prompts you for the REST, JSON, and other information it needs to generate the code.
-* **Magnet examples.** Run <code>gen -l</code> to display a numbered list of REST by example files developed by Magnet for some common REST-based web services<code>r2m</code>. <code>gen</code> then asks you to specify the number of the file you want to use.
+* **Magnet examples.** Run <code>gen -l</code> to display a numbered list of REST by example files developed by Magnet for some common REST-based web services. <code>gen</code> then asks you to specify the number of the file you want to use.
 * **Github examples.** Download a REST by example specification file from the Magnet Github repository and generate code from its REST and JSON information. When you use this option, the specification file is saved to your local directory.
 
-### <code>gen</code> full syntax 
+### <code>gen</code> Full Syntax 
 <pre>
 gen -e --examples| -i --interactive| -l --list| -d --download 
 [-c --class *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] 
