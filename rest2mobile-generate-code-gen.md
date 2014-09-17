@@ -20,8 +20,8 @@ The most important <code>r2m</code> command is <code>gen</code>, which generates
 
 ### <code>gen</code> full syntax 
 <pre>
-gen -e | -i | -l | -d 
-[-c *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] 
+gen -e --examples| -i --interactive| -l --list| -d --download 
+[-c --class *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] 
 [ios | js | android]</pre>
 
 <table>
@@ -33,18 +33,89 @@ gen -e | -i | -l | -d
 </thead>
 <tbody>
   <tr>
-    <td><code>-e *filespec*</code></td>
-    <td>**File mode**. Generate code from a REST by example specification (See [[Create a REST by Example File| rest2mobile-create-spec-file]]). The *filespec* argument can be a URL, a file name, or a directory that contains multiple REST by example files. If <code>gen</code> finds more than one file in *filespec*, it displays a numbered list of the files and asks you to choose one.</td>
+    <td>
+      <code>-e *filespec*</code><br>
+      <code>--examples *filespec*</code>
+    </td>
+    <td>
+      **File mode**. Generate code from a REST by example specification (See [[Create a REST by Example File| 
+      rest2mobile-create-spec-file]]). The *filespec* argument can be a URL, a file name, or a directory that
+      contains multiple REST by example files. If <code>gen</code> finds more than one file in *filespec*, it
+      displays a numbered list of the files and asks you to choose one.
+    </td>
   </tr>
   <tr>
-    <td><code>-i</code></td>
+    <td>
+      <code>-i</code><br>
+      <code>--interactive</code>
+    </td>
     <td>**Interactive mode**. Generate code from information that you provide interactively to <code>gen</code>.</td>
   </tr>
   <tr>
-    <td><code>-l [*num*]</code></td>
+    <td>
+      <code>-l [*num*]</code>
+      <code>--list [*num*]</code>  
+    </td>
     <td>**Examples mode**. Generate code from one of the the REST by example specification files provided by Magnet. <code>gen</code> displays a numbered list of REST by example files, and you enter the number of the file you want to use. If you already know the number, you can enter <code>gen -l *num*</code> to specify it.</td>
   </tr>
- 
+  <tr>
+    <td>
+      <code>-d *filename*</code>
+      <code>--download [*filename*]</code>  
+    </td>
+    <td>
+      **Download mode.** Download a REST by example specification file from the Magnet git repository and 
+      generate code from it. The file is saved to the current directory.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>-c *ClassName*</code><br>
+      <code>--class *ClassName*</code></td>
+    <td>The name of the class that <code>gen</code> generates for the REST request(s).</td>
+  </tr>
+  <tr>
+    <td>
+      <code>-n *prefix*</code><br>
+      <code>--namespace *prefix*</code></td>
+    <td>
+      **iOS and JavaScript only.** The prefix string that <code>gen</code> should prepend to
+      the class(es) it creates.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>-p *package_name*</code><br>
+      <code>--package *package_name*</code></td>
+    <td>
+      **Android only.** The Java package name for the class that <code>gen</code> generates. The default is
+      <code>com.magnet</code>.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>-o *directory*</code><br>
+      <code>--output *directory*</code></td>
+    <td>
+      The directory where <code>gen</code> saves the generated code. The default is 
+      <code>*current_directory*/mobile</code>.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>-f</code><br>
+      <code>--force</code></td>
+    <td>
+      Delete the existing output directory and its contents before generating new code.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>ios | android | javascript</code><br>
+    <td>
+      The platform for which <code>gen</code> should generate code. By default, <code>gen</code> generates code
+      for all three platforms at the same time. Separate multiple platforms with spaces.
+    </td>
+  </tr>
 </tbody>
 </table>
 **\<platform>**
