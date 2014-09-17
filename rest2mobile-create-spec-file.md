@@ -1,7 +1,7 @@
 ## Create a REST by Example File
 
 ### Overview
-To generate rest2mobile code using the <code>r2m</code> tool, you need to provide a "REST by Example" file that contains a specification of actual REST request URLs and their expected JSON response. The rest2mobile <code>r2m</code> tool generates code based on this specification.
+To generate rest2mobile code using the <code>r2m</code> tool, you need to provide a "REST by example" file that contains a specification of actual REST request URLs and their expected JSON response. The rest2mobile <code>r2m</code> tool generates code based on this specification.
 
 The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus) character delimit the required specifications. Everything else is text, usually based on actual URLs or JSON. To see sample files, you can browse the [r2m-examples](https://github.com/magnetsystems/r2m-examples/tree/master/samples) repository. The following section describes the file syntax in more detail.
 
