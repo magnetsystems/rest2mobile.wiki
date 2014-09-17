@@ -14,24 +14,39 @@
 The most important <code>r2m</code> command is <code>gen</code>, which generates rest2mobile code from a sample REST request URL and the expected JSON for that request. You have several options for specifying the URL and JSON:
 
 * **REST by example specification file.** Run <code>gen</code> with the <code>-e *filename*</code> option to use a REST by example specification file containing the URL and JSON. See [[Create a REST by Example File| rest2mobile-create-spec-file]].
-* **Magnet examples.** Run <code>gen -l</code> to display a list of REST by example files developed by Magnet for some common REST-based web services<code>r2m</code>.
 * **Interactive specification:** When you run <code>gen -i</code>, <code>r2m</code> prompts you for the REST, JSON, and other information it needs to generate the code.
+* **Magnet examples.** Run <code>gen -l</code> to display a numbered list of REST by example files developed by Magnet for some common REST-based web services<code>r2m</code>. <code>gen</code> then asks you to specify the number of the file you want to use.
+* **Github examples.** Download a REST by example specification file from the Magnet Github repository and generate code from its REST and JSON information. When you use this option, the specification file is saved to your local directory.
 
 ### <code>gen</code> full syntax 
 <pre>
 gen -e | -i | -l | -d 
-[-c *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] [ios | js | android]</pre>
+[-c *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] 
+[ios | js | android]</pre>
 
-The gen command generates native Android, iOS, and JavaScript code for your mobile app to interface with REST APIs. First create a REST specification by example; then pass the specification to the get command with the -e option (or run **gen -i** to have r2m prompt you for the specification). The get command uses the specification to build the code for you. 
-
-The REST specification by example file is essentially a request/response example for the REST API your app connects to. You can create the spec by simply copying and pasting request/response examples from the developer documentation for the particular API. For information about creating the specification file, see [[Create the r2m specification file]].
+<table>
+<thead>
+  <tr>
+    <th>Argument</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><code>-e *filespec*</code></td>
+    <td>**File mode**. Generate code from a REST by example specification (See [[Create a REST by Example File| rest2mobile-create-spec-file]]). The *filespec* argument can be a URL, a file name, or a directory that contains multiple REST by example files. If <code>gen</code> finds more than one file in *filespec*, it displays a numbered list of the files and asks you to choose one.</td>
+  </tr>
+  <tr>
+    <td><code>-i</code></td>
+    <td>**Interactive mode**. Generate code from information that you provide interactively to <code>gen</code>.</td>
+  </tr>
+  <tr>
+    <td><code>-l [*num*]</code></td>
+    <td>**Examples mode**. Generate code from one of the the REST by example specification files provided by Magnet. <code>gen</code> displays a numbered list of REST by example files, and you enter the number of the file you want to use. If you already know the number, you can enter <code>gen -l *num*</code> to specify it.</td>
+  </tr>
  
-You can also run **gen -l** to see a list of samples specifications included with r2m.
- 
-You can run the gen command in interactive mode with the -i option. r2m prompts you for the necessary arguments and the REST specification.
- 
-#### Arguments
- 
+</tbody>
+</table>
 **\<platform>**
 
 Where <platform> is the mobile platform for which to generate assets. If you do not specify the platform, the command generates code for all platforms. Valid values are **ios**, **android**, and **js**.
