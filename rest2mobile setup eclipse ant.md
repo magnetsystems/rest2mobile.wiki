@@ -2,10 +2,12 @@
 
 This topic describes how to build Android apps with the rest2mobile SDK, using Eclipse or Ant. For these build environments, you have to configure your Android project to use the rest2mobile SDK library as an Android library project.
 
-## Downloading the Software
-To download the software
+## Get the SDK
+To get the SDK, 
+[download the rest2mobile Android SDK zip file]
+(https://github.com/magnetsystems/r2m-sdk-android/archive/master.zip).
 
-### Building with Eclipse
+### Set Up Eclipse
 To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a library project:
 
 1. Select **File > Import** from the menu bar, then select **Android > Existing Android Code Into Workspace**.
@@ -21,7 +23,7 @@ To use the rest2mobile Android SDK in Eclipse, you need to expose the SDK as a l
 6. Select *magnetlib-1.0.0*, click **OK** to accept the added library, then click **OK** again to close<br>
    the **Properties** dialog.
 
-### Building with Ant
+### Set Up Ant
 To build an Android app that uses the rest2mobile SDK using Ant, you need to update your Android project to use the SDK, using the **android** command-line tool that comes with the Android SDK. Put the <code>magnetlib-1.0.0</code> directory that comes with the download at the same level as your Android project directory. For example, suppose your Android project has the following organization:
 <pre>
 workspace/
