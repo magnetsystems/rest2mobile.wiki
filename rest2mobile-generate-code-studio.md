@@ -150,9 +150,10 @@ After you click <bold>Generate Service</bold>, you should see the generated code
     To learn more about accessing JSON data with the Java beans, see [[Access JSON Data]]
 --->
 </dl>
-<table>
+Previous:[[Develop an app with rest2mobile]]
+<!--table>
     <tr>
         <td style="width:50%;">Previous:[[Develop an app with rest2mobile]]</td>
         <!--td style="width:50%;">[[Update the build file (Android)]]:Next</td-->
     </tr>
-</table>
+</table-->
