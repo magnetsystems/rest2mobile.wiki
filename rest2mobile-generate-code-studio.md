@@ -153,6 +153,6 @@ After you click <bold>Generate Service</bold>, you should see the generated code
 <table>
     <tr>
         <td style="width:50%;">Previous:[[Develop an app with rest2mobile]]</td>
-        <td style="width:50%;">[[Update the build file (Android)]]:Next</td>
+        <!--td style="width:50%;">[[Update the build file (Android)]]:Next</td-->
     </tr>
 </table>
