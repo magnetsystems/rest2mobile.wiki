@@ -13,16 +13,5 @@
   * [[Set Up Eclipse or Ant| rest2mobile-setup-eclipse-ant]]
   * [[Specify a REST Example| rest2mobile-create-spec-file ]]
   * [[Generate Code (Command-Line)| rest2mobile-generate-code-gen]]
-  * [[Generate Code for Eclipse or Ant| rest2mobile-generate-code-eclipse-ant]]
   * [[JavaScript samples]]
   * [[Build and Unit Test JavaScript Code Using Grunt|rest2mobile-build-test-js-grunt]]
-
-
-<!---
-* [[Develop an app with rest2mobile]]
-  * Run the plugin
-  * Update the build file
-  * Send a REST request
-  * Access the JSON data
-* Feedback
--->
