@@ -4,6 +4,7 @@
 
 ### General features of <code>r2m</code>
 
+* **gen** generate Mobile API
 * **?** displays help 
 * **Tab** does completion
 * **<CTRL>+D** aborts a command
