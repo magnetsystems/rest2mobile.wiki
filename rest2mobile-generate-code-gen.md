@@ -7,7 +7,7 @@
 * **gen** generate Mobile API
 * **?** displays help 
 * **Tab** does completion
-* **<CTRL>+D** aborts a command
+* **CTRL+D** aborts a command
 * **exit** exits <code>r2m</code>
 
 ### The <code>gen</code> command
