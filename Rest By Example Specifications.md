@@ -47,14 +47,14 @@ The example above is very simple, but the REST-by-Example syntax also supports c
 
 The following sections describe this in details.
 
-### Comments (<code>#</code>)
-Comment lines can be added anywhere in the example file, and must start with <code>#</code>. These lines are not processed by the parser:
+### Method name (<code>+Name</code>)
+The first thing you need to do is to give a name to your method. This will be the name of the method for the REST API in the generated class. Note the name of the class is specified as a command-line argument <code>-c</code> when invoking <code>r2m</code>.
+Example:
 ```
-# REST example for the Google Time zone API
-+Name getTimeZone
-# GET request
++Name getDistance
 +Request
-https://maps.googleapis.com/maps/api/timezone/json?location=...
+http://maps.googleapis.com/maps/api/distancematrix/json?...
+...
 ```
 
 ### Request (<code>+Request</code>)
@@ -201,6 +201,16 @@ public class AnObject {
     return k3;
   }
 ```
+### Comments (<code>#</code>)
+Comment lines can be added anywhere in the example file, and must start with <code>#</code>. These lines are not processed by the parser:
+```
+# REST example for the Google Time zone API
++Name getTimeZone
+# GET request
++Request
+https://maps.googleapis.com/maps/api/timezone/json?location=...
+```
+
 ## Full Syntax Reference
 
 ### Name section
