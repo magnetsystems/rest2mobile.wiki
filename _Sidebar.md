@@ -7,7 +7,7 @@
 
 **iOS**
 
-- [rest2mobile plugin for Xcode](https://github.com/magnetsystems/r2m-plugin-ios/blob/master/README.md)
+- [rest2mobile plugin](https://github.com/magnetsystems/r2m-plugin-ios/blob/master/README.md)
 - [rest2mobile SDK](https://github.com/magnetsystems/r2m-sdk-ios/blob/master/README.md)
 
 **JavaScript**
