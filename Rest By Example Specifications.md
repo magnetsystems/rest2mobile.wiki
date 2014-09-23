@@ -21,17 +21,17 @@ https://maps.googleapis.com/maps/api/timezone/json?location=39.6034810,-119.6822
 }
 ```
 
-The format was made simple and expressive to allow anybody to quickly write and read REST example file.
+The format was made simple and expressive to allow anybody to quickly write and read REST example files.
 
 1. Name your method with <code>+Name</code> 
-2. Copy-paste the input and output of the REST requests from a curl command, your browser, or some REST documentation. 
+2. Copy-paste the input and output of the REST request from a curl command, your browser, or some REST documentation. 
 3. Use tokens to indicate where the request <code>+Request</code> and response <code>+Response</code> are.
 
 ... and you are good to go. 
 
-The <code>r2m</code> tool takes care of generating the method and object model from the payloads, headers, path and query parameters as native mobile API (Android, iOS, or Javascript).
+The <code>r2m</code> tool takes care of generating the method and object model from the payloads, headers, path and query parameters as native mobile API (for Android, iOS, or Javascript).
 
-For instance, here's the generated asynchronous method on Android looks like: 
+For instance, here's how the generated asynchronous method on Android looks like: 
 (run **r2m gen -d GoogleTimeZone -f android** to see the full code)
 
 ```java
@@ -58,16 +58,16 @@ https://maps.googleapis.com/maps/api/timezone/json?location=...
 ```
 
 ### Request (<code>+Request</code>)
-This indicates the start of a request section containing the HTTP method, request URL, optional Headers, and body if any.
+This indicates the start of a request section containing the HTTP method, request URL, optional Headers (in  <code>+Headers</code> sub-section), and body (in <code>+Body<code> sub-section).
 
 ### Response (<code>+Response</code>)
-This indicates the start of a response section containing the payload. 
+This indicates the start of a response section containing the payload (in <code>+Body</code> sub-section)
 
 ### Body (<code>+Body</code>)
-This indicates the start of a request body (if after <code>+Request</code>), or response body (if after <code>+Response</code>). 
+This indicates the start of a request body (when located after <code>+Request</code>), or response body (when located after <code>+Response</code>). 
 
 ### Headers (<code>+Headers</code>)
-You specify request Headers section after the <code>+Headers</code> token under the <code>+Request</code> section. All headers will end up as parameters in the generated method.
+You specify the request Headers section with the <code>+Headers</code> token as a sub-section of the <code>+Request</code> section. All headers will end up as parameters in the generated method.
 
 Example: [SFUserQuery](https://github.com/magnetsystems/r2m-examples/blob/master/samples/SFUserQuery.txt)
 ```
@@ -79,22 +79,23 @@ Example: [SFUserQuery](https://github.com/magnetsystems/r2m-examples/blob/master
 +Response 
  { ...}
 ```
-Here's the resulting iOS method (run **r2m gen -d SFQuery -fw ios** to see it yourself):
+Here's the resulting iOS method:
 ```objectivec
 -(MMCall *)sFUserQuery:(NSString *)q
          Authorization:(NSString *)authorization
                success:(void (^)(SFUserQueryResult *response))success
                failure:(void (^)(NSError *error))failure;
 ```
+(run **r2m gen -d SFQuery -fw ios** to see it yourself)
 
-### Content-Type
+#### No need for Content-Type
 Do not specify a <code>Content-Type</code> header, otherwise it will end up as a parameter of the generated method. Instead, the REST-by-Example parser automatically discovers the content type by analyzing the payload. Currently, it only supports 3 types:
 - application/json
 - application/x-www-form-urlencoded
 - text/plain
 
 ### Path params
-Path params are indicated with <code>{}</code> in the URL and end up as parameters in the generated method.
+Path params are indicated with <code>{}</code> in the URL and also end up as parameters in the generated method.
 
 Example: (GSUserTopics)[https://github.com/magnetsystems/r2m-examples/blob/master/samples/GSUserTopics]
 ```
@@ -110,10 +111,10 @@ Resulting method on Android:
      StateChangedListener listener
   );
 ```
-(run **r2m gen -d GSUserTopics -f android** for full code)
+(run **r2m gen -d GSUserTopics -f android** to see full code)
 
 ### Query params
-All query params ends up in the generated method as parameters.
+All query params end up in the generated method as parameters.
 
 Example (GoogleDistance)[https://github.com/magnetsystems/r2m-examples/blob/master/samples/google-distance.txt]
 ```
