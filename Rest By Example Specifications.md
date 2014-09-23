@@ -29,7 +29,7 @@ The format was made simple and expressive to allow anybody to quickly write and 
 
 ... and you are good to go. 
 
-The <code>r2m</code> tool takes care of generating the object model from the payloads, headers, path and query parameters in the native Mobile API. 
+The <code>r2m</code> tool takes care of generating the method and object model from the payloads, headers, path and query parameters as native mobile API (Android, iOS, or Javascript).
 
 For instance, here's the generated asynchronous method on Android looks like: 
 (run **r2m gen -d GoogleTimeZone -f android** to see the full code)
@@ -135,6 +135,9 @@ Generated iOS method:
 ```
 (run **r2m gen -d GoogleDistance -f ios** for full code)
 
+### Generating multiple methods
+Instead of passing a file path or a URL to the <code>r2m</code> tool, you can specify a directory containing multiple REST examples specifications. This way, <code>r2m</code> can generate multiple methods in the same class file.
+ 
 ### Generation errors
 The REST-by-Example parser will generate errors if it cannot infer objects types  from the JSON example. Those errors will happen when it encounters:
 - a <code>null</code> value
