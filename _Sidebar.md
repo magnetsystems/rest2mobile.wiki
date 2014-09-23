@@ -5,4 +5,4 @@
 
 ***
 
-[Rest by Example Specifications](https://github.com/magnetsystems/rest2mobile/wiki/Rest-By-Example-Specifications)
+* [Rest by Example Specifications](https://github.com/magnetsystems/rest2mobile/wiki/Rest-By-Example-Specifications)
