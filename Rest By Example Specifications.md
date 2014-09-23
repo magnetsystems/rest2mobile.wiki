@@ -48,7 +48,7 @@ The example above is very simple, but the REST-by-Example syntax also supports c
 The following sections describe this in details.
 
 ### Method name (<code>+Name</code>)
-The first thing you need to do is to give a name to your method. This will be the name of the method for the REST API in the generated class. Note the name of the class is specified as a command-line argument <code>-c</code> when invoking <code>r2m</code>.
+The first thing you need to do is to give a name to your method. This will be the name of the method for the REST API in the generated class. Note the name of the class is specified with the command-line argument <code>-c <className></code> when invoking <code>r2m</code>.
 Example:
 ```
 +Name getDistance
