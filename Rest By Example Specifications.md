@@ -81,10 +81,10 @@ Example: [SFUserQuery](https://github.com/magnetsystems/r2m-examples/blob/master
 ```
 Here's the resulting iOS method (run **r2m gen -d SFQuery -fw ios** to see it yourself):
 ```objectivec
-(MMCall *)sFUserQuery:(NSString *)q
-        Authorization:(NSString *)authorization
-              success:(void (^)(SFUserQueryResult *response))success
-              failure:(void (^)(NSError *error))failure;
+-(MMCall *)sFUserQuery:(NSString *)q
+         Authorization:(NSString *)authorization
+               success:(void (^)(SFUserQueryResult *response))success
+               failure:(void (^)(NSError *error))failure;
 ```
 
 ### Content-Type
@@ -124,14 +124,14 @@ http://maps.googleapis.com/maps/api/distancematrix/json?origins=435+Tasso+Street
 ```
 Generated iOS method: 
 ```objectivec
-(MMCall *)googleDistance:(NSString *)origins
-              destinations:(NSString *)destinations
-                    sensor:(NSString *)sensor
-                      mode:(NSString *)mode
-                  language:(NSString *)language
-                     units:(NSString *)units
-                   success:(void (^)(GoogleDistanceResult *response))success
-                   failure:(void (^)(NSError *error))failure;
+-(MMCall *)googleDistance:(NSString *)origins
+             destinations:(NSString *)destinations
+                   sensor:(NSString *)sensor
+                     mode:(NSString *)mode
+                 language:(NSString *)language
+                    units:(NSString *)units
+                  success:(void (^)(GoogleDistanceResult *response))success
+                  failure:(void (^)(NSError *error))failure;
 ```
 (run **r2m gen -d GoogleDistance -f ios** for full code)
 
