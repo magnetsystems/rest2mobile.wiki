@@ -1,4 +1,4 @@
-## Generate Code (Command-Line)
+## Code Generation (Command-Line)
 
 <code>r2m</code> is a command-line interface to the rest2mobile code generator. When you run <code>r2m</code>, you enter a simple command shell. At the command line for this shell, you can enter commands for controlling <code>r2m</code> and generating code. 
 
