@@ -318,7 +318,7 @@ If this section is found between a Request section and Response section, the cod
 
 ### Response Section
 **Syntax:**<br>
-<code>+Response [*responseCode*][*responseMIMEType*]</code>
+<code>+Response [*responseCode*][*responseMIMEType*]</code><br>
 **Description:**<br>
 **Required**. Indicates that the next Body section contains the expected JSON response for the REST request specified in the previous Request section. *responseCode* is an optional parameter to <code>+Response</code> that specifies the expected HTTP response code. *responseMIMEType* is an optional parameter that specifies the MIME type of the expected response.<br>
 **Example:**<br>
