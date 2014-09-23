@@ -12,7 +12,7 @@
 
 **JavaScript**
 
-- [rest2mobile CLI (r2m)](https://github.com/magnetsystems/r2m-cli/blob/master/README.md)
+- [rest2mobile CLI](https://github.com/magnetsystems/r2m-cli/blob/master/README.md)
 - [rest2mobile SDK](https://github.com/magnetsystems/r2m-sdk-js/blob/master/README.md)
 
 **Rest by Example**
