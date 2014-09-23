@@ -1,11 +1,202 @@
-## Specify a REST example
+## REST-by-Example file
 
 ### Overview
-To generate rest2mobile code using the <code>r2m</code> tool, you need to provide a "REST by example" file that contains a specification of actual REST request URLs and their expected JSON response. The rest2mobile <code>r2m</code> tool generates code based on this specification.
 
-The file has a simple syntax. Section headers prefaced by a <code>+</code> (plus) character delimit the required specifications. Everything else is text, usually based on actual URLs or JSON. To see sample files, you can browse the [r2m-examples](https://github.com/magnetsystems/r2m-examples/tree/master/samples) repository. The following section describes the file syntax in more detail.
+To generate Mobile APIs using the <code>r2m</code> tool, you need to provide a "REST-by-example" file that describes your REST API.
+Here's one example from the [r2m-examples](https://github.com/magnetsystems/r2m-examples/samples) repo.
+```
++Name getTimeZone
 
-## File Syntax
++Request
+https://maps.googleapis.com/maps/api/timezone/json?location=39.6034810,-119.6822510&timestamp=1331161200&sensor=true
+
++Response
+{
+   "dstOffset" : 0,
+   "rawOffset" : -28800,
+   "status" : "OK",
+   "timeZoneId" : "America/Los_Angeles",
+   "timeZoneName" : "Pacific Standard Time"
+}
+```
+
+The format was made simple and expressive to allow anybody to quickly write and read REST example file.
+
+1. Name your method with <code>+Name</code> 
+2. Copy-paste the input and output of the REST requests from a curl command, your browser, or some REST documentation. 
+3. Use tokens to indicate where the request <code>+Request</code> and response <code>+Response</code> are.
+
+... and you are good to go. 
+
+The <code>r2m</code> tool takes care of generating the object model from the payloads, headers, path and query parameters in the native Mobile API. 
+
+For instance, here's the generated asynchronous method on Android looks like: 
+(run **r2m gen -d GoogleTimeZone -f android** to see the full code)
+
+```java
+  Call<TimeZoneResult> getTimeZone(
+     String location,
+     String timestamp,
+     String sensor,
+     StateChangedListener listener
+  );  
+```
+
+The example above is very simple, but the REST-by-Example syntax also supports complex APIs allowing you to define path params, headers, POST/PUT/DELETE requests, and other payload types.
+
+The following sections describe this in details.
+
+### Comments (<code>#</code>)
+Comment lines can be added anywhere in the example file, and must start with <code>#</code>. These lines are not processed by the parser:
+```
+# REST example for the Google Time zone API
++Name getTimeZone
+# GET request
++Request
+https://maps.googleapis.com/maps/api/timezone/json?location=...
+```
+
+### Request (<code>+Request</code>)
+This indicates the start of a request section containing the HTTP method, request URL, optional Headers, and body if any.
+
+### Response (<code>+Response</code>)
+This indicates the start of a response section containing the payload. 
+
+### Body (<code>+Body</code>)
+This indicates the start of a request body (if after <code>+Request</code>), or response body (if after <code>+Response</code>). It is optional under the <code>+Response</code> section
+
+### Headers (<code>+Headers</code>)
+You specify request Headers section after the <code>+Headers</code> token under the <code>+Request</code> section. All headers will end up as parameters in the generated method.
+
+Example: [SFUserQuery](https://github.com/magnetsystems/r2m-examples/blob/master/samples/SFUserQuery.txt)
+```
++Name SFUserQuery
++Request
+  GET https://na15.salesforce.com/services/data/v31.0/query/?q=SELECT+name+from+User
++Headers
+  Authorization:Bearer someAccessToken
++Response 
+ { ...}
+```
+Here's the resulting iOS method (run **r2m gen -d SFQuery -fw ios** to see it yourself):
+```objectivec
+(MMCall *)sFUserQuery:(NSString *)q
+        Authorization:(NSString *)authorization
+              success:(void (^)(SFUserQueryResult *response))success
+              failure:(void (^)(NSError *error))failure;
+```
+
+### Content-Type
+Do not specify a <code>Content-Type</code> header, otherwise it will end up as a parameter of the generated method. Instead, the REST-by-Example parser automatically discovers the content type by analyzing the payload. Currently, it only supports 3 types:
+- application/json
+- application/x-www-form-urlencoded
+- text/plain
+
+### Path params
+Path params are indicated with <code>{}</code> in the URL and end up as parameters in the generated method.
+
+Example: (GSUserTopics)[https://github.com/magnetsystems/r2m-examples/blob/master/samples/GSUserTopics]
+```
++Name UserFollowTopics
++Request
+https://api.getsatisfaction.com/people/{userId}/followed/topics.json
+...
+```
+Resulting method on Android: 
+```java
+  Call<UserFollowTopicsResult> userFollowTopics(
+     String userId,
+     StateChangedListener listener
+  );
+```
+(run **r2m gen -d GSUserTopics -f android** for full code)
+
+### Query params
+All query params ends up in the generated method as parameters.
+
+Example (GoogleDistance)[https://github.com/magnetsystems/r2m-examples/blob/master/samples/google-distance.txt]
+```
++Name googleDistance
++Request
+http://maps.googleapis.com/maps/api/distancematrix/json?origins=435+Tasso+Street+Palo+Alto+CA&destinations=Embarcadero+Street+San+Francisco+CA&sensor=false&mode=driving&language=en&units=imperial
+...
+```
+Generated iOS method: 
+```objectivec
+(MMCall *)googleDistance:(NSString *)origins
+              destinations:(NSString *)destinations
+                    sensor:(NSString *)sensor
+                      mode:(NSString *)mode
+                  language:(NSString *)language
+                     units:(NSString *)units
+                   success:(void (^)(GoogleDistanceResult *response))success
+                   failure:(void (^)(NSError *error))failure;
+```
+(run **r2m gen -d GoogleDistance -f ios** for full code)
+
+### Generation errors
+The REST-by-Example parser will generate errors if it cannot infer objects types  from the JSON example. Those errors will happen when it encounters:
+- a <code>null</code> value
+- an empty list <code>[]</code>
+- an empty associative array <code>{}</code>
+
+Example of an unsupported payload:
+```json
+{
+  "aKey": null,
+  "aList": [],
+  "anObject" : {}
+}
+```
+
+You can work around these errors 2 ways.
+- Remove the unsupported entry. In this case, the entry will be ignored during marshalling.
+- Specify the expected value. For instance, if <code>aKey</code> is supposed to be a String, then replace <code>null</code> with <code>"somestring"</code>. Similarly, you can replace <code>[]</code> with <code>[1, 2]</code> or <code>{}</code> with <code>{ "k1": "string", "k2": 1, "k3":true }</code>, provided that the values have the same schema as what would be expected for <code>aList</code> and <code>anObject</code>
+
+If you want to preserve <code>aKey</code> and <code>anObject</code> but do not care about <code>aList</code>, here is how you could describe the payload:
+```json
+{
+  "aKey": "string",
+  "anObject" : { "k1": "string", "k2": 1, "k3": true }
+}
+```
+
+The class generated for this payload would be:
+```java
+public class AMethodResult {
+  
+  private String aKey;
+  
+  private AnObject anObject;
+
+  public String getAKey() {
+    return aKey;
+  }
+  public AnObject getAnObject() {
+    return anObject;
+  }
+```
+and:
+```java
+public class AnObject {
+  
+  private String k1;
+  
+  private Integer k2;
+  
+  private Boolean k3;
+
+  public String getK1() {
+    return k1;
+  }
+  public Integer getK2() {
+    return k2;
+  }
+  public Boolean getK3() {
+    return k3;
+  }
+```
+## Full Syntax Reference
 
 ### Name section
 **Syntax:** <code>+Name *methodName*</code><br>
