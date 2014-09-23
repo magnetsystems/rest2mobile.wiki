@@ -4,5 +4,5 @@
 * [[Generate Code (Command-Line)| rest2mobile-code-generation]]
 * [[Set Up JavaScript Apps| rest2mobile-setup-javascript]]
   * [[Set Up Eclipse or Ant| rest2mobile-setup-eclipse-ant]]
-  * [[JavaScript samples]]
+  * [[JavaScript samples | JavaScript samples]]
   * [[Build and Unit Test JavaScript Code Using Grunt|rest2mobile-build-test-js-grunt]]
