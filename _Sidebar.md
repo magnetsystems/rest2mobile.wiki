@@ -1,8 +1,4 @@
 * [[Home]]
-* [[Generate Code in Android Studio| rest2mobile-generate-code-studio]]
-* [[Specify a REST Example| Rest-By-Example-Specifications]]
-* [[Generate Code (Command-Line)| rest2mobile-code-generation]]
-* [[Set Up JavaScript Apps| rest2mobile-setup-javascript]]
-  * [[Set Up Eclipse or Ant| rest2mobile-setup-eclipse-ant]]
-  * [[JavaScript samples | JavaScript samples]]
-  * [[Build and Unit Test JavaScript Code Using Grunt|rest2mobile-build-test-js-grunt]]
+* [Android - rest2mobile plugin for Android Studio and IntelliJ IDEA](https://github.com/magnetsystems/r2m-plugin-android/blob/master/README.md)
+* [iOS - rest2mobile plugin for Xcode](https://github.com/magnetsystems/r2m-plugin-ios/blob/master/README.md)
+* [JavaScript - rest2mobile CLI (r2m)](https://github.com/magnetsystems/r2m-examples/blob/master/README.md)
