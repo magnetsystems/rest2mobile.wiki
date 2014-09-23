@@ -11,6 +11,7 @@ Here's one example from the [r2m-examples](https://github.com/magnetsystems/r2m-
 https://maps.googleapis.com/maps/api/timezone/json?location=39.6034810,-119.6822510&timestamp=1331161200&sensor=true
 
 +Response
++Body
 {
    "dstOffset" : 0,
    "rawOffset" : -28800,
@@ -63,7 +64,7 @@ This indicates the start of a request section containing the HTTP method, reques
 This indicates the start of a response section containing the payload. 
 
 ### Body (<code>+Body</code>)
-This indicates the start of a request body (if after <code>+Request</code>), or response body (if after <code>+Response</code>). It is optional under the <code>+Response</code> section
+This indicates the start of a request body (if after <code>+Request</code>), or response body (if after <code>+Response</code>). 
 
 ### Headers (<code>+Headers</code>)
 You specify request Headers section after the <code>+Headers</code> token under the <code>+Request</code> section. All headers will end up as parameters in the generated method.
