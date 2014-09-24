@@ -8,7 +8,7 @@ To use the rest2mobile Android SDK in Eclipse, set up the SDK as a library proje
 1. Select **File > Import** from the menu bar, then select **Android > Existing Android Code Into Workspace**.
 2. Click **Next**, then click **Browse** to search for rest2mobile Android SDK folder.
 3. Navigate to the folder where you downloaded the rest2mobile Android SDK, usually<br>
-   <code>r2m-sdk-android/</code>. Select the <code>magnetlib-1.1.0</code> folder and click **Finish**.<br>
+   <code>r2m-sdk-android/</code>. Select the <code>magnetlib-1.0.0</code> folder and click **Finish**.<br>
    This adds a new project called **magnetlib-1.0.0**.
 4. In the **Package Explorer** view, right-click the **magnetlib-1.0.0** project folder, choose<br>
    **Properties**, select **Android** from the left pane, then in the right pane under **Library**, ensure that
