@@ -97,7 +97,7 @@ Do not specify a <code>Content-Type</code> header, otherwise it will end up as a
 ### Path params
 Path params are indicated with <code>{}</code> in the URL and also end up as parameters in the generated method.
 
-Example: (GSUserTopics)[https://github.com/magnetsystems/r2m-examples/blob/master/samples/GSUserTopics]
+Example [GSUserTopics](https://github.com/magnetsystems/r2m-examples/blob/master/samples/GSUserTopics):
 ```
 +Name UserFollowTopics
 +Request
@@ -116,7 +116,7 @@ Resulting method on Android:
 ### Query params
 All query params end up in the generated method as parameters.
 
-Example (GoogleDistance)[https://github.com/magnetsystems/r2m-examples/blob/master/samples/google-distance.txt]
+Example [GoogleDistance](https://github.com/magnetsystems/r2m-examples/blob/master/samples/google-distance.txt):
 ```
 +Name googleDistance
 +Request
