@@ -16,5 +16,6 @@
 - [rest2mobile SDK](https://github.com/magnetsystems/r2m-sdk-js/blob/master/README.md)
 
 **Rest by Example**
+- [Command-line tool](https://github.com/magnetsystems/r2m-cli/blob/master/README.md)
 - [Specifications](https://github.com/magnetsystems/rest2mobile/wiki/Rest-By-Example-Specifications)
 - [Examples](https://github.com/magnetsystems/r2m-examples/tree/master/samples)
