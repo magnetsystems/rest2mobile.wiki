@@ -13,3 +13,4 @@ To use the rest2mobile Android SDK in Eclipse, set up the SDK as a library proje
    the left pane, then in the right pane under **Library**, click **Add**.
 6. Select *magnetlib-1.0.0*, click **OK** to accept the added library, then click **OK** again to close 
    the **Properties** dialog.
+7. Then generate the Android code for your REST services using [r2m command tool](https://github.com/magnetsystems/r2m-cli) and copy the code in the <code>src</code> folder of your Eclipse project. 
