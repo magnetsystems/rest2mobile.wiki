@@ -77,7 +77,7 @@ Example: [SFUserQuery](https://github.com/magnetsystems/r2m-examples/blob/master
 +Headers
   Authorization:Bearer someAccessToken
 +Response 
- { ...}
+ ...
 ```
 Here's the resulting iOS method:
 ```objectivec
