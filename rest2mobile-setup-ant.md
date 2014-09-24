@@ -6,13 +6,13 @@ To use the rest2mobile SDK with Android using Ant, update your Android project t
    directory. For example, if your Android project has the following organization:
 <pre>
 workspace/
-    android_project/
+&nbsp;android_project/
 </pre>
 Put the rest2mobile SDK library in <code>workspace/magnetlib-1.0.0</code>: 
 <pre>
 workspace/
-    android_project/
-    magnetlib-1.0.0/
+&nbsp;android_project/
+&nbsp;magnetlib-1.0.0/
 </pre>
 
 2. Open a command prompt, then navigate to the directory that contains your Android project.
