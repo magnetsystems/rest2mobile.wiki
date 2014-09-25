@@ -11,7 +11,7 @@ The sections below describe how errors are handled in Android, iOS and Javascrip
 
 Check the [Android rest2mobile SDK Javadoc](https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html) , for full details about the SDK.
 
-#### Asynchronous blocking invocation
+#### Blocking invocation
 
 You can extract the error details from the <code>ExecutionException</code> thrown during <code>Call.get()</code> invocations. 
 
@@ -30,7 +30,7 @@ Example:
      } 
 ```
 
-#### Asynchronous non-blocking invocations
+#### Non-blocking invocations
 
 Using <code>StateChangedListener</code>, the error is passed into the <code>Call.onError()</code> method.
 
