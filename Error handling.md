@@ -61,8 +61,8 @@ The error description can be found in the <code>NSError</code> object.
 
 Example:
 ```objectivec
-NSHTTPURLResponse *errorResponse = error.userInfo[@"com.alamofire.serialization.response.error.response"];
-NSData *errorResponseData = error.userInfo[@"com.alamofire.serialization.response.error.data"];
+NSHTTPURLResponse *errorResponse = error.userInfo[MMControllerErrorDomainFailingResponseErrorKey];
+NSData *errorResponseData = error.userInfo[MMControllerErrorDomainFailingResponseDataErrorKey];
 NSLog(@"status code = %ld", (long)errorResponse.statusCode);
 NSLog(@"error payload = %@", errorResponseData);
 ```
