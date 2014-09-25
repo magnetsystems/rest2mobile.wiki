@@ -1,6 +1,6 @@
 ## Error handling
 
-API invocations sometimes fails. In rest2mobile, there are 2 kinds of errors:
+API invocations sometimes fail. In rest2mobile, there are 2 kinds of errors:
 
 - HTTP response errors, say with a 404 or 500 HTTP error code
 - Marshalling errors, in case the response payload format is incompatible with the one expected by controller.
