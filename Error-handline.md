@@ -1,0 +1,113 @@
+## Error handling
+
+API invocations sometimes fails. In rest2mobile, there are 2 kinds of errors:
+
+- HTTP response errors, say with a 404 or 500 HTTP error code
+- Marshalling errors, in case the response payload format is incompatible with the one expected by controller.
+
+The sections below describe how errors are handled in Android, iOS and Javascript rest2mobile SDKs.
+
+### Android SDK
+
+Check the [Android rest2mobile SDK Javadoc](https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html) , for full details about the SDK.
+
+#### Asynchronous blocking invocation
+
+You can extract the error details from the <code>ExecutionException</code> thrown during <code>Call.get()</code> invocations. 
+
+Example:
+
+```java
+    // Make async call to REST service
+    Call<GeoCodeResult> g =  restController.getGeoCode(E_ADDRESS, "true", null);
+     try {
+         // this blocks until the call completes 
+         GeoCodeResult resultGeoCode = g.get();
+     } catch (ExecutionException ee) {
+          // actual request errors are retrieved using "getCause()" method
+          // This will retrieve the HTTP error response body
+         ee.getCause().getMessage();
+     } 
+```
+
+#### Asynchronous non-blocking invocations
+
+Using <code>StateChangedListener</code>, the error is passed into the <code>Call.onError()</code> method.
+
+Example:
+
+```java
+    Call<GeoCodeResult> g2 =  restController.getGeoCode(E_ADDRESS, "true", new StateChangedListener() {
+      @Override
+      public void onExecuting(Call<?> call, ProgressData data) {
+      }
+
+      @Override
+      public void onSuccess(Call<?> call) throws Throwable {
+      }
+
+      @Override
+      public void onError(Call<?> call, Throwable cause) {
+          // actual request error is encapsulated in "cause" parameter
+          // This will retrieve the HTTP error response body
+        cause.getMessage(); 
+      }
+    });
+```
+
+### iOS SDK
+
+The error description can be found in the <code>NSError</code> object. 
+
+Example:
+```objectivec
+NSHTTPURLResponse *errorResponse = error.userInfo[@"com.alamofire.serialization.response.error.response"];
+NSData *errorResponseData = error.userInfo[@"com.alamofire.serialization.response.error.data"];
+NSLog(@"status code = %ld", (long)errorResponse.statusCode);
+NSLog(@"error payload = %@", errorResponseData);
+```
+
+### JS SDK
+
+In Javascript, the error callback contains information about the error.
+
+Example:
+
+```javascript
+var controller = new MagnetJS.Controllers.HelloWorldController();
+controller.postHello({
+    success : function(){},
+    
+    // responsePayload will return as string if it cannot parse to JSON
+    // details</code> object is different between node.js and web
+    error : function(responsePayload, details){} 
+});
+```
+
+#### <code>details</code> object in node.js
+
+```javascript
+{
+  body : '' // request data 
+  info : {
+    metadata : {}, // request metadata
+    url : '', // request url
+    request : {}, // nodejs request object
+    response : {} // nodejs response object
+  },
+  status : 200 // status code
+}
+```
+
+#### <code>details</code> object on PhoneGap/web:
+
+```javascript
+{
+  body : '' // request data 
+  info : {
+    url : '', // request url
+    xhr : {} // XMLHTTPRequest object
+  },
+  status : 200 // status code
+}
+```
