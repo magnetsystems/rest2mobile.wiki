@@ -3,13 +3,13 @@
 API invocations sometimes fail. In rest2mobile, there are 2 kinds of errors:
 
 - HTTP response errors, say with a 404 or 500 HTTP error code
-- Marshalling errors, in case the response payload format is incompatible with the one expected by tghe generated API.
+- Marshalling errors, in case the response payload format is incompatible with the one expected by the generated API.
 
 The sections below describe how errors are handled in the Android, iOS and Javascript rest2mobile SDKs.
 
 ### Android SDK
 
-Check the [Android rest2mobile SDK Javadoc](https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html) , for full details about the SDK.
+Check the [Android rest2mobile SDK Javadoc](https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html), for full details about the SDK.
 
 #### Blocking invocation
 
