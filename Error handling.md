@@ -57,6 +57,8 @@ Example:
 
 ### iOS SDK
 
+Check the [iOS rest2mobile SDK AppleDoc](http://cocoadocs.org/docsets/Rest2Mobile/), for full details about the SDK.
+
 The error description can be found in the <code>NSError</code> object. 
 
 Example:
