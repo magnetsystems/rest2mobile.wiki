@@ -69,6 +69,8 @@ NSLog(@"error payload = %@", errorResponseData);
 
 ### JS SDK
 
+Check the [JS rest2mobile SDK documentation](https://magnetsystems.github.io/r2m-sdk-js/), for full details about the SDK.
+
 In Javascript, the error callback contains information about the error.
 
 Example:
