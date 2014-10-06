@@ -9,11 +9,16 @@ The sections below describe how errors are handled in the Android, iOS and Javas
 
 ### Android SDK
 
-Check the [Android rest2mobile SDK Javadoc](https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html), for full details about the SDK.
+#### Error handling per http code
+**2xx**
+If the result is non-null, then the developers can obtain the result by calling get () on the result object. However, if the result is null, Magnet SDK will throw `java.util.concurrent.ExecutionException`.
 
+**401 - 500**
+Throws `HTTPCallException`. You may then call `getMessage()` to learn the detail of the exception.
+	
 #### Blocking invocation
 
-You can extract the error details from the <code>ExecutionException</code> thrown during <code>Call.get()</code> invocations. 
+You can extract the error details from the <code>ExecutionException</code> being thrown during <code>Call.get()</code> invocations. 
 
 Example:
 
@@ -23,10 +28,10 @@ Example:
      try {
          // this blocks until the call completes 
          GeoCodeResult resultGeoCode = g.get();
-     } catch (ExecutionException ee) {
-          // actual request errors are retrieved using "getCause()" method
-          // This will retrieve the HTTP error response body
-         ee.getCause().getMessage();
+     } catch (Exception e) {
+         e.getMessage();
+         if (e instanceof HttpCallException)
+             (HttpCallException)e).getResponseCode();
      } 
 ```
 
@@ -48,13 +53,14 @@ Example:
 
       @Override
       public void onError(Call<?> call, Throwable cause) {
-          // actual request error is encapsulated in "cause" parameter
-          // This will retrieve the HTTP error response body
-        cause.getMessage(); 
+          cause.getMessage(); 
+          if (e instanceof HttpCallException)
+              (HttpCallException)cause).getResponseCode();
       }
     });
 ```
 
+Check the [Android rest2mobile SDK Javadoc](https://magnetsystems.github.io/r2m-sdk-android/reference/com/magnet/android/mms/MagnetMobileClient.html) for full details about the SDK.
 ### iOS SDK
 
 Check the [iOS rest2mobile SDK AppleDoc](http://cocoadocs.org/docsets/Rest2Mobile/), for full details about the SDK.
