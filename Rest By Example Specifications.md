@@ -270,7 +270,7 @@ https://maps.googleapis.com/maps/api/timezone/json?location=...
     <td>
       The path for this specific REST request. To use a placeholder for a path component, surround the component
       name with braces <code>{ }</code>. The resulting method for the REST request will have an input argument
-      with the same name as the name in braces.
+      with the same name as the name in braces. Some examples contains default value for the path params, this allows them to be loaded and tested directly from the plugins: a default path params value for an example can be specified by following the path param name with ':default_value'. ( for example <code>{yyyy:2014}</code>).
     </td>
   </tr>
   <tr>
