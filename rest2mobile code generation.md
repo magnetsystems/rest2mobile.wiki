@@ -111,7 +111,8 @@ gen -e --examples| -i --interactive| -l --list| -d --download
       <code>-j</code><br>
       <code>--policy</code></td>
     <td>
-      Ignore values in JSON payload from which the code generator cannot infer the type. This includes <code>null</code>, empty arrays <code>[]</code>, and empty dictionaries <code>{}</code>
+      Ignore values in JSON payload from which the code generator cannot infer the type. This includes <code>null</code>, empty arrays <code>[]</code>, and empty dictionaries <code>{}</code>. For these values,
+the generator will exclude from the object model any properties with invalid json entries.
     </td>
   </tr>
   <tr>
