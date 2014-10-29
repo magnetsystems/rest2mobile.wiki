@@ -22,7 +22,7 @@ The most important <code>r2m</code> command is <code>gen</code>, which generates
 ### <code>gen</code> Full Syntax 
 <pre>
 gen -e --examples| -i --interactive| -l --list| -d --download 
-[-c --class *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-f] [-w]
+[-c --class *class*] [-p *package*] [-n *namespace*] [-o *dir*] [-j IGNORE] [-f] [-w]
 [ios | js | android]</pre>
 
 <table>
@@ -108,10 +108,18 @@ gen -e --examples| -i --interactive| -l --list| -d --download
   </tr>
   <tr>
     <td>
+      <code>-j</code><br>
+      <code>--policy</code></td>
+    <td>
+      Ignore values in JSON payload from which the code generator cannot infer the type. This includes <code>null</code>, empty arrays <code>[]</code>, and empty dictionaries <code>{}/<code>
+    </td>
+  </tr>
+  <tr>
+    <td>
       <code>-f</code><br>
       <code>--force</code></td>
     <td>
-      Delete the existing output directory and its contents before generating new code.
+      Delete the existing output directory and its contents before generating new code. 
     </td>
   </tr>
   <tr>
