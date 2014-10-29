@@ -158,6 +158,8 @@ You can work around these errors 2 ways.
 - Remove the unsupported entry. In this case, the entry will be ignored during marshalling.
 - Specify the expected value. For instance, if <code>aKey</code> is supposed to be a String, then replace <code>null</code> with <code>"somestring"</code>. Similarly, you can replace <code>[]</code> with <code>[1, 2]</code> or <code>{}</code> with <code>{ "k1": "string", "k2": 1, "k3":true }</code>, provided that the values have the same schema as what would be expected for <code>aList</code> and <code>anObject</code>
 
+_Note: in rest2mobile,1.1.0, the command-line tool introduced an option <code>--policy IGNORE</code> to ignore those invalid values, and still generate native code. Similarly, the plugins will just warn you that there are <code>null</code>, <code>[]</code>, or </code>{}</code> in the payload. However they will still generate valid native code: the properties with invalid values will simply be excluded from the generated object model.__
+
 If you want to preserve <code>aKey</code> and <code>anObject</code> but do not care about <code>aList</code>, here is how you could describe the payload:
 ```json
 {
