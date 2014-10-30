@@ -58,7 +58,7 @@ http://maps.googleapis.com/maps/api/distancematrix/json?...
 ```
 
 ### Request (<code>+Request</code>)
-This indicates the start of a request section containing the HTTP method, request URL, optional Headers (in  <code>+Headers</code> sub-section), and body (in <code>+Body<code> sub-section).
+This indicates the start of a request section containing the HTTP method, request URL, optional Headers (in  <code>+Headers</code> sub-section), and body (in <code>+Body</code> sub-section).
 
 ### Response (<code>+Response</code>)
 This indicates the start of a response section containing the payload (in <code>+Body</code> sub-section)
