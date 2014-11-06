@@ -1,4 +1,4 @@
-<img src="http://developer.magnet.com/tmp/img/logo_r2m_main.png"
+<img src="http://developer.magnet.com/img/logo_r2m_main.png"
  alt="rest2mobile logo" title="rest2mobile" align="right" />
 ### What is rest2mobile?
 
