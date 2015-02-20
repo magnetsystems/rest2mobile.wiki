@@ -21,7 +21,7 @@ https://maps.googleapis.com/maps/api/timezone/json?location=39.6034810,-119.6822
 }
 ```
 
-The format was made simple and expressive to allow anybody to quickly write and read REST example files.
+The format was made simple and expressive to allow anybody to quickly write and read REST example files. You can edit them yourself, or use the API wizard from the IDE plugins for [Android Studio](https://github.com/magnetsystems/r2m-plugin-android) and [XCode](https://github.com/magnetsystems/r2m-plugin-ios)
 
 1. Name your method with <code>+Name</code> 
 2. Copy-paste the input and output of the REST request from a curl command, your browser, or some REST documentation. 
@@ -29,7 +29,7 @@ The format was made simple and expressive to allow anybody to quickly write and 
 
 ... and you are good to go. 
 
-The <code>r2m</code> tool takes care of generating the method and object model from the payloads, headers, path and query parameters as native mobile API (for Android, iOS, or Javascript).
+The <code>r2m</code> tool takes care of generating the method and object model from the payloads, headers, path and query parameters as native mobile API (for Android, iOS, or Javascript). 
 
 For instance, here's how the generated asynchronous method on Android looks like: 
 (run **r2m gen -d GoogleTimeZone -f android** to see the full code)
